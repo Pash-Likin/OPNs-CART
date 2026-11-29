@@ -1,0 +1,7 @@
+﻿reference_variant,variant,metric,difference_direction,paired_datasets,mean_difference_pp,ci95_low_pp,ci95_high_pp,p_wilcoxon,exploratory,p_holm_acc_macro_f1_family
+fast_exact,cart_gini,accuracy,reference_minus_method,24,0.8096566336152083,0.1863189101052198,1.4687265133774206,0.03948163986206055,True,0.1579265594482422
+fast_exact,cart_gini,macro_f1,reference_minus_method,24,-0.2542884129064583,-1.1903335497830427,0.6769806867087632,0.704756498336792,True,1.0
+fast_exact,cart_gini_capacity,accuracy,reference_minus_method,24,1.531603339286,0.8058671700094343,2.2891930964959317,0.0015796422958374023,True,0.009477853775024414
+fast_exact,cart_gini_capacity,macro_f1,reference_minus_method,24,-0.18032862393424995,-1.2054673973337249,0.8319525313241519,0.6634435653686523,True,1.0
+fast_exact,cart_gini_pair,accuracy,reference_minus_method,24,1.040288170937875,0.39183747658130724,1.7886851774525638,0.0035042762756347656,True,0.017521381378173828
+fast_exact,cart_gini_pair,macro_f1,reference_minus_method,24,0.04751290983091668,-0.8028748815109573,0.970030477704333,0.8774070739746094,True,1.0

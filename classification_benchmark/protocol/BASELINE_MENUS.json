@@ -1,0 +1,256 @@
+{
+  "cart_gini": [
+    {
+      "max_depth": 3,
+      "min_samples_leaf": 3,
+      "ccp_alpha": 0
+    },
+    {
+      "max_depth": 3,
+      "min_samples_leaf": 5,
+      "ccp_alpha": 0
+    },
+    {
+      "max_depth": 5,
+      "min_samples_leaf": 3,
+      "ccp_alpha": 0
+    },
+    {
+      "max_depth": 5,
+      "min_samples_leaf": 5,
+      "ccp_alpha": 0
+    },
+    {
+      "max_depth": 8,
+      "min_samples_leaf": 3,
+      "ccp_alpha": 0
+    },
+    {
+      "max_depth": 8,
+      "min_samples_leaf": 5,
+      "ccp_alpha": 0
+    }
+  ],
+  "cart_ccp": [
+    {
+      "max_depth": null,
+      "min_samples_leaf": 1,
+      "ccp_alpha": 0.0001
+    },
+    {
+      "max_depth": null,
+      "min_samples_leaf": 1,
+      "ccp_alpha": 0.001
+    },
+    {
+      "max_depth": null,
+      "min_samples_leaf": 1,
+      "ccp_alpha": 0.005
+    },
+    {
+      "max_depth": null,
+      "min_samples_leaf": 1,
+      "ccp_alpha": 0.01
+    },
+    {
+      "max_depth": null,
+      "min_samples_leaf": 1,
+      "ccp_alpha": 0.02
+    },
+    {
+      "max_depth": null,
+      "min_samples_leaf": 1,
+      "ccp_alpha": 0.05
+    }
+  ],
+  "cart_elc": [
+    {
+      "max_depth": 3,
+      "combinations": 2,
+      "min_samples_leaf": 3,
+      "plane_budget_per_node": 2048
+    },
+    {
+      "max_depth": 3,
+      "combinations": 2,
+      "min_samples_leaf": 5,
+      "plane_budget_per_node": 2048
+    },
+    {
+      "max_depth": 5,
+      "combinations": 2,
+      "min_samples_leaf": 3,
+      "plane_budget_per_node": 2048
+    },
+    {
+      "max_depth": 5,
+      "combinations": 2,
+      "min_samples_leaf": 5,
+      "plane_budget_per_node": 2048
+    },
+    {
+      "max_depth": 8,
+      "combinations": 2,
+      "min_samples_leaf": 3,
+      "plane_budget_per_node": 2048
+    },
+    {
+      "max_depth": 8,
+      "combinations": 2,
+      "min_samples_leaf": 5,
+      "plane_budget_per_node": 2048
+    }
+  ],
+  "shape2cart": [
+    {
+      "max_depth": 3,
+      "min_samples_leaf": 3,
+      "pairwise_candidates": 1.0,
+      "inner_max_depth": 3,
+      "inner_max_leaf_nodes": 8
+    },
+    {
+      "max_depth": 3,
+      "min_samples_leaf": 5,
+      "pairwise_candidates": 1.0,
+      "inner_max_depth": 3,
+      "inner_max_leaf_nodes": 8
+    },
+    {
+      "max_depth": 5,
+      "min_samples_leaf": 3,
+      "pairwise_candidates": 1.0,
+      "inner_max_depth": 3,
+      "inner_max_leaf_nodes": 8
+    },
+    {
+      "max_depth": 5,
+      "min_samples_leaf": 5,
+      "pairwise_candidates": 1.0,
+      "inner_max_depth": 3,
+      "inner_max_leaf_nodes": 8
+    },
+    {
+      "max_depth": 8,
+      "min_samples_leaf": 3,
+      "pairwise_candidates": 1.0,
+      "inner_max_depth": 3,
+      "inner_max_leaf_nodes": 8
+    },
+    {
+      "max_depth": 8,
+      "min_samples_leaf": 5,
+      "pairwise_candidates": 1.0,
+      "inner_max_depth": 3,
+      "inner_max_leaf_nodes": 8
+    }
+  ],
+  "odt": [
+    {
+      "max_depth": 3,
+      "min_samples_leaf": 3,
+      "lambda": "log",
+      "projection_model": "PPR",
+      "numProj": 3
+    },
+    {
+      "max_depth": 3,
+      "min_samples_leaf": 5,
+      "lambda": "log",
+      "projection_model": "PPR",
+      "numProj": 3
+    },
+    {
+      "max_depth": 5,
+      "min_samples_leaf": 3,
+      "lambda": "log",
+      "projection_model": "PPR",
+      "numProj": 3
+    },
+    {
+      "max_depth": 5,
+      "min_samples_leaf": 5,
+      "lambda": "log",
+      "projection_model": "PPR",
+      "numProj": 3
+    },
+    {
+      "max_depth": 8,
+      "min_samples_leaf": 3,
+      "lambda": "log",
+      "projection_model": "PPR",
+      "numProj": 3
+    },
+    {
+      "max_depth": 8,
+      "min_samples_leaf": 5,
+      "lambda": "log",
+      "projection_model": "PPR",
+      "numProj": 3
+    }
+  ],
+  "cart_gini_capacity": [
+    {
+      "max_depth": 6,
+      "min_samples_leaf": 3,
+      "ccp_alpha": 0
+    },
+    {
+      "max_depth": 6,
+      "min_samples_leaf": 5,
+      "ccp_alpha": 0
+    },
+    {
+      "max_depth": 10,
+      "min_samples_leaf": 3,
+      "ccp_alpha": 0
+    },
+    {
+      "max_depth": 10,
+      "min_samples_leaf": 5,
+      "ccp_alpha": 0
+    },
+    {
+      "max_depth": 16,
+      "min_samples_leaf": 3,
+      "ccp_alpha": 0
+    },
+    {
+      "max_depth": 16,
+      "min_samples_leaf": 5,
+      "ccp_alpha": 0
+    }
+  ],
+  "cart_gini_pair": [
+    {
+      "max_depth": 3,
+      "min_samples_leaf": 3,
+      "ccp_alpha": 0
+    },
+    {
+      "max_depth": 3,
+      "min_samples_leaf": 5,
+      "ccp_alpha": 0
+    },
+    {
+      "max_depth": 5,
+      "min_samples_leaf": 3,
+      "ccp_alpha": 0
+    },
+    {
+      "max_depth": 5,
+      "min_samples_leaf": 5,
+      "ccp_alpha": 0
+    },
+    {
+      "max_depth": 8,
+      "min_samples_leaf": 3,
+      "ccp_alpha": 0
+    },
+    {
+      "max_depth": 8,
+      "min_samples_leaf": 5,
+      "ccp_alpha": 0
+    }
+  ]
+}

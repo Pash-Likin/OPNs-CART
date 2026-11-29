@@ -1,0 +1,323 @@
+{
+  "ablation": {
+    "source": "opns_cart_ablation24_fast_exact_20261118",
+    "manifest_sha256": "48c695b3a81a945cc9cb19ea9a02fbb8f981f8177b1716bd6a695ca7a2474170",
+    "verified_release_files": 789,
+    "server_summary_sha256": "167cb30f94ef006d6cc48cfe25239de1ac96505db0ab0c8243f837f136ae268a",
+    "full_replay_platform": "Windows-11-10.0.26200-SP0",
+    "replay_folds": 360,
+    "server_replay_match": "all classification metrics and structural summaries; per-run timing differs"
+  },
+  "budget_split": {
+    "source": "opns_cart_budget_split24_20261118",
+    "manifest_sha256": "f8565361c8724a79a386a344cb5f221a9f5fd20f3eae7e75f19bc2cec2998e38",
+    "verified_release_files": 792,
+    "archive": "budget24_results.tar.gz",
+    "archive_sha256": "3d9a1d19bd9f43b16b17be5bfb04f3360824b85d5bae54a8482e66ac45fcbd81",
+    "files": 375,
+    "folds": 360,
+    "fitness_rows": 2520,
+    "workers": 4,
+    "platform": "Linux-5.15.0-186-generic-x86_64-with-glibc2.35"
+  },
+  "main_v4": {
+    "source_directory": "historical100_six_retuned_v4",
+    "source_protocol_sha256": "0251d360d1c678c280469c900d0883a879d3e7f93308d277086fcb0e1660d4c9",
+    "datasets": 24,
+    "methods": [
+      "fast_exact",
+      "cart_gini",
+      "cart_ccp",
+      "cart_elc",
+      "shape2cart",
+      "odt"
+    ],
+    "outer_completed": 2160,
+    "inner_fit_statuses": {
+      "COMPLETED": 25459,
+      "TIMEOUT": 461
+    },
+    "selection": "historically outcome-selected",
+    "final_predictions_and_models": "copied and hash-checked",
+    "code": {
+      "original_runtime_files_verified": 79,
+      "original_hash_source": "classification_benchmark/config/original_v4/PROTOCOL.json",
+      "correction_source": "Original ODT revision script plus archived ODT_LABEL_FIX.json",
+      "odt_changed_files": {
+        "backend/odt_worker.R": {
+          "original_sha256": "ad1d8d6f71b74eb8b3feafa006d7b717861ff06d157f892d6bda43eb3239d443",
+          "corrected_sha256": "f0aa4bab44ad377408943c41c9b6c82616b81d448d20279ffc3e87533ad47afd"
+        },
+        "run.py": {
+          "original_sha256": "291c0ad1761a86da95c5838ea849c08ff11e8bffce571d16f81b68672b098df1",
+          "corrected_sha256": "ec52c26f4f6c92102ca74e883390531812c738c9db4941f381962c8718ba909b"
+        }
+      },
+      "historical_manifest_hashes": {
+        "base_manifest_sha256": "b8177036a7409c1afe4bcae0c20e8329cbaa309d808707f84f1f48bb2454524b",
+        "corrected_manifest_sha256": "05cb6b3cb56007c89dfc63e7e99bf58e4c158e28c3948ad27523c57d46f6e76d"
+      },
+      "paper24_manifest_sha256": "12c6036d946becdc7a212ffdb8b8b5bfbce08729679e36479115143c986aead6",
+      "paper24_manifest_files": 2044,
+      "paper24_cohort_binding": "49c84fa105482bf65b7cd3654aee5b03b3f288a8ff8367424e5fe17decbf06ad",
+      "run_entrypoint": "classification_benchmark/run.py",
+      "linux_resources": "Local R and compiler packages with offline Python 3.13 alternative wheels"
+    }
+  },
+  "linux_offline_dependencies": {
+    "file": "opns_cart_budget24_wheels_linux_x86_64_cp313.tar.gz",
+    "sha256": "ac94af041293e00393f712317c64d7aebe53d5226871bd0c60be96540d38fe4f",
+    "python_abi": "cp313",
+    "arch": "x86_64"
+  },
+  "verification": {
+    "all_three_release_manifests": "passed",
+    "shared_frozen_datasets_and_splits": 24,
+    "main_oof_prediction_rows_scored": 1319430,
+    "main_metric_readback": {
+      "fields": [
+        "accuracy",
+        "macro_f1",
+        "weighted_f1"
+      ],
+      "fold_rows": 2160,
+      "repeat_rows": 720,
+      "dataset_method_rows": 144,
+      "paired_rows": 120,
+      "absolute_tolerance": 1e-10,
+      "status": "passed"
+    },
+    "main_cpu_smoke_test": {
+      "platform": "Windows",
+      "dataset": "pmlb_appendicitis",
+      "methods": [
+        "fast_exact",
+        "cart_gini",
+        "cart_ccp",
+        "shape2cart"
+      ],
+      "completed_outer_jobs": 12,
+      "profile": "retuned",
+      "status": "passed"
+    },
+    "main_offline_python_dependency_resolution": "passed (pip dry run for Linux x86_64 Python 3.13)",
+    "main_native_six_method_linux_rerun": "Recorded under audited_revision.linux_server_result_archives as classification_w32 (2043 of 2160 outer tasks completed)"
+  },
+  "audited_revision": {
+    "title": "双通道OPNs-CART的分类性能、结构消融与搜索预算",
+    "entrypoint": "classification_benchmark/run.py",
+    "default_cohort": "paper24_grouped",
+    "grouped_cohort_binding": "81feadf3a3cc066477c12144df0ff6daf6f1d8698364d58e09e0c187a264503b",
+    "grouped_outer_folds_validated": 360,
+    "grouped_inner_folds_validated": 720,
+    "archived_prediction_files_verified": 2160,
+    "active_manifest_sha256": {
+      "classification_benchmark": "b91bdd368a9cd25aacfa48d2f9de70eaa24e7897dc08f0c3323a125e09f9fa8c",
+      "structure_ablation": "63bad291ce7e91f91d88b8d326c7c14c91841f5d77b884358d6eba7f4adcfb70",
+      "search_budget_and_split_rules": "1cff24cc8fd3536231b73cf6a6da137ed2a38f6b6b0ab88299d2acaf8a8f9576"
+    },
+    "windows_smoke_checks": {
+      "verify_classification": {
+        "completed_outer_jobs": 12,
+        "datasets": [
+          "pmlb_appendicitis"
+        ]
+      },
+      "verify_structure": {
+        "completed_outer_jobs": 18,
+        "datasets": [
+          "pmlb_appendicitis"
+        ]
+      },
+      "verify_search_budget": {
+        "completed_outer_jobs": 42,
+        "datasets": [
+          "pmlb_backache",
+          "pmlb_haberman"
+        ]
+      },
+      "verify_capacity": {
+        "completed_outer_jobs": 9,
+        "datasets": [
+          "pmlb_appendicitis"
+        ]
+      }
+    },
+    "python_outer_jobs_checked": 81,
+    "metric_regressions": "passed",
+    "workflow_regressions_without_native": "passed",
+    "linux_elc_compile_and_odt_runtime": "Native ELC and ODT executions are recorded in the imported Linux server runs",
+    "formal_refits": "24 datasets and 360 outer folds per method in the six-method classification report",
+    "followup_validation": {
+      "windows_smoke_checks": {
+        "verify_depth_classification": {
+          "profile": "retuned",
+          "outer_jobs": 12,
+          "datasets": [
+            "pmlb_appendicitis"
+          ],
+          "run_manifest_sha256": "09c15a17d8bd3330f6bfdba052efb32f54859b83ee800dedc7b4edeca66efa0a"
+        },
+        "verify_decode_reports": {
+          "profile": "retuned",
+          "outer_jobs": 18,
+          "datasets": [
+            "pmlb_appendicitis"
+          ],
+          "run_manifest_sha256": "09c15a17d8bd3330f6bfdba052efb32f54859b83ee800dedc7b4edeca66efa0a"
+        },
+        "verify_capacity_pair": {
+          "profile": "retuned",
+          "outer_jobs": 12,
+          "datasets": [
+            "pmlb_appendicitis"
+          ],
+          "run_manifest_sha256": "09c15a17d8bd3330f6bfdba052efb32f54859b83ee800dedc7b4edeca66efa0a"
+        },
+        "verify_budget_fixed": {
+          "profile": "fixed",
+          "outer_jobs": 21,
+          "datasets": [
+            "pmlb_backache"
+          ],
+          "run_manifest_sha256": "09c15a17d8bd3330f6bfdba052efb32f54859b83ee800dedc7b4edeca66efa0a"
+        },
+        "verify_budget_retuned": {
+          "profile": "retuned",
+          "outer_jobs": 21,
+          "datasets": [
+            "pmlb_backache"
+          ],
+          "run_manifest_sha256": "09c15a17d8bd3330f6bfdba052efb32f54859b83ee800dedc7b4edeca66efa0a"
+        }
+      },
+      "windows_outer_jobs_completed": 84,
+      "metric_regressions": "passed",
+      "workflow_regressions_without_native": "passed, including early rejection, restart and scratch directory cleanup",
+      "linux_execution": "Imported from Linux server; local Windows checks used the Python workflow",
+      "formal_refits": "See audited_revision.linux_server_result_archives for coverage by run",
+      "independent_confirmation_cohort": "not supplied"
+    },
+    "result_output_root": "classification_benchmark/outputs",
+    "budgeted_elc_followup": {
+      "variant": "cart_elc_budgeted",
+      "candidate_budget_per_node": 2048,
+      "proposal_policy": "uniform joint sample-feature pair ranks without replacement, exact if within budget",
+      "local_validation": "Manifest, metric and Python workflow checks passed on Windows; Linux native execution is recorded in server_result",
+      "server_result": {
+        "completed_outer_folds": 720,
+        "completed_inner_fits": 8640,
+        "results": "classification_benchmark/outputs/elc_budgeted_24_w32"
+      }
+    },
+    "linux_server_result_archives": {
+      "archives": [
+        {
+          "name": "opns_cart_results_w32_20261125_115406.tar.gz",
+          "sha256": "944e725d111a40cc6dcdf9fee816f1f51437526be590469bb1d7a272ad9ccd1c",
+          "regular_files": 506419
+        },
+        {
+          "name": "opns_cart_elc_budgeted_24_w32_20261125_123803.tar.gz",
+          "sha256": "183872498e11883c72f7ea1df27efe4f0667ce3648414fe38ebe610f8d8f494b",
+          "regular_files": 52957
+        }
+      ],
+      "runs": {
+        "classification_w32": {
+          "status": "INCOMPLETE",
+          "completed_outer_folds": 2043,
+          "planned_outer_folds": 2160,
+          "files": 160662,
+          "path": "classification_benchmark/outputs/classification_w32"
+        },
+        "structure_w32": {
+          "status": "COMPLETE",
+          "completed_outer_folds": 2160,
+          "planned_outer_folds": 2160,
+          "files": 116681,
+          "path": "classification_benchmark/outputs/structure_w32"
+        },
+        "search_budget_fixed_w32": {
+          "status": "COMPLETE",
+          "completed_outer_folds": 2520,
+          "planned_outer_folds": 2520,
+          "files": 15159,
+          "path": "classification_benchmark/outputs/search_budget_fixed_w32"
+        },
+        "search_budget_retuned_w32": {
+          "status": "COMPLETE",
+          "completed_outer_folds": 2520,
+          "planned_outer_folds": 2520,
+          "files": 136119,
+          "path": "classification_benchmark/outputs/search_budget_retuned_w32"
+        },
+        "capacity_w32": {
+          "status": "COMPLETE",
+          "completed_outer_folds": 1440,
+          "planned_outer_folds": 1440,
+          "files": 77797,
+          "path": "classification_benchmark/outputs/capacity_w32"
+        },
+        "elc_budgeted_24_w32": {
+          "status": "COMPLETE",
+          "completed_outer_folds": 720,
+          "planned_outer_folds": 720,
+          "files": 52957,
+          "path": "classification_benchmark/outputs/elc_budgeted_24_w32"
+        }
+      },
+      "summary_path": "results_summary",
+      "workers_per_run": 32,
+      "numeric_threads_per_worker": 1,
+      "planned_outer_folds": 11520,
+      "completed_outer_folds": 11403,
+      "incomplete_exhaustive_elc_outer_tasks": {
+        "no_valid_configuration": 108,
+        "final_timeout": 9
+      }
+    },
+    "local_server_archive_verification": {
+      "source_archive": "opns_cart.tar.gz",
+      "source_sha256": "eadc35e104a96ca83359fb09fd62762283c23fc07695ea82fd0f5364d240139c",
+      "main_run_directories_verified": 6,
+      "main_run_files_verified_by_path_and_size": 559375,
+      "restored_file_count": 2327,
+      "restored_files_by_path": {
+        "classification_benchmark/outputs/elc_budgeted_smoke": 897,
+        "classification_benchmark/outputs/linux_smoke_w32": 1415,
+        "classification_benchmark/budget24_wheels": 12,
+        "classification_benchmark/elc_budgeted_24_w32.log": 1,
+        "run_all.sh": 1,
+        "opns_cart_elc_budget_patch_20261125.tar.gz": 1
+      },
+      "installation_scope": "The Linux-specific installed Python and R environments and backend runtime remain in the source archive. The local project retains offline dependencies and setup scripts."
+    },
+    "current_reporting": {
+      "primary_model_summary": "results_summary/MODEL_SUMMARY.csv",
+      "metric_contrasts": "results_summary/METRIC_CONTRASTS.csv",
+      "main_comparison_holm_family_size": 10,
+      "fit_time_unit": "CPU seconds per final fit",
+      "paired_fit_time_ratio": "Comparator CPU seconds divided by fast_exact CPU seconds on the same dataset and run, summarized by the median across datasets",
+      "documentation": [
+        "README.md",
+        "structure_ablation/README.md",
+        "search_budget_and_split_rules/README.md"
+      ],
+      "followups_deferred_until_review": [
+        "ODT penalty retuning",
+        "isolated single-worker timing",
+        "independent confirmation cohort"
+      ],
+      "classification_report": {
+        "status": "COMPLETE",
+        "datasets": 24,
+        "methods": 6,
+        "completed_outer_folds": 2160,
+        "planned_outer_folds": 2160,
+        "elc_plane_budget_per_node": 2048
+      },
+      "completed_outer_folds": 10800
+    }
+  }
+}

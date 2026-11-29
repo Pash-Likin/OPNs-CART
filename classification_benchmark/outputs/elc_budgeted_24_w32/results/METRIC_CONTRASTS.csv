@@ -1,0 +1,3 @@
+﻿reference_variant,variant,metric,difference_direction,paired_datasets,mean_difference_pp,ci95_low_pp,ci95_high_pp,p_wilcoxon,exploratory,p_holm_acc_macro_f1_family
+fast_exact,cart_elc_budgeted,accuracy,reference_minus_method,24,1.9997480662697085,0.9262530688083042,3.1781127191029,0.00027811527252197266,True,0.0005562305450439453
+fast_exact,cart_elc_budgeted,macro_f1,reference_minus_method,24,0.4722678997457083,-0.5217325822563155,1.6339751055669194,0.4389305114746094,True,0.4389305114746094

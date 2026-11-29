@@ -1,0 +1,6 @@
+run_id,status,workers,profile,datasets,methods,completed_outer_folds,planned_outer_folds,elapsed_seconds,relative_results_path
+classification,COMPLETE,32,retuned,24,6,2160,2160,,results_summary
+structure_w32,COMPLETE,32,retuned,24,6,2160,2160,1092.7468461990356,classification_benchmark/outputs/structure_w32/results
+search_budget_fixed_w32,COMPLETE,32,fixed,24,7,2520,2520,602.238963842392,classification_benchmark/outputs/search_budget_fixed_w32/results
+search_budget_retuned_w32,COMPLETE,32,retuned,24,7,2520,2520,1232.1862087249756,classification_benchmark/outputs/search_budget_retuned_w32/results
+capacity_w32,COMPLETE,32,retuned,24,4,1440,1440,459.3315761089325,classification_benchmark/outputs/capacity_w32/results

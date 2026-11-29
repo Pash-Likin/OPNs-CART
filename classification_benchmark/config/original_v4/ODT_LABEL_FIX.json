@@ -1,0 +1,558 @@
+{
+  "fix": "odt_fixed_width_decimal_class_labels",
+  "applied_unix": 1794820864.1903036,
+  "base_manifest_sha256": "b8177036a7409c1afe4bcae0c20e8329cbaa309d808707f84f1f48bb2454524b",
+  "corrected_manifest_sha256": "05cb6b3cb56007c89dfc63e7e99bf58e4c158e28c3948ad27523c57d46f6e76d",
+  "archived_outer_jobs": 90,
+  "archived_jobs": [
+    {
+      "run_id": "historical100_six_retuned_v4",
+      "dataset": "pmlb_collins",
+      "outer": "outer_4",
+      "backup": "repair_backups/odt_labels_1794820864156013484/runs/pmlb_collins/odt/outer_4"
+    },
+    {
+      "run_id": "historical100_six_retuned_v4",
+      "dataset": "pmlb_collins",
+      "outer": "outer_6",
+      "backup": "repair_backups/odt_labels_1794820864156013484/runs/pmlb_collins/odt/outer_6"
+    },
+    {
+      "run_id": "historical100_six_retuned_v4",
+      "dataset": "pmlb_collins",
+      "outer": "outer_14",
+      "backup": "repair_backups/odt_labels_1794820864156013484/runs/pmlb_collins/odt/outer_14"
+    },
+    {
+      "run_id": "historical100_six_retuned_v4",
+      "dataset": "pmlb_collins",
+      "outer": "outer_10",
+      "backup": "repair_backups/odt_labels_1794820864156013484/runs/pmlb_collins/odt/outer_10"
+    },
+    {
+      "run_id": "historical100_six_retuned_v4",
+      "dataset": "pmlb_collins",
+      "outer": "outer_1",
+      "backup": "repair_backups/odt_labels_1794820864156013484/runs/pmlb_collins/odt/outer_1"
+    },
+    {
+      "run_id": "historical100_six_retuned_v4",
+      "dataset": "pmlb_collins",
+      "outer": "outer_2",
+      "backup": "repair_backups/odt_labels_1794820864156013484/runs/pmlb_collins/odt/outer_2"
+    },
+    {
+      "run_id": "historical100_six_retuned_v4",
+      "dataset": "pmlb_collins",
+      "outer": "outer_0",
+      "backup": "repair_backups/odt_labels_1794820864156013484/runs/pmlb_collins/odt/outer_0"
+    },
+    {
+      "run_id": "historical100_six_retuned_v4",
+      "dataset": "pmlb_collins",
+      "outer": "outer_12",
+      "backup": "repair_backups/odt_labels_1794820864156013484/runs/pmlb_collins/odt/outer_12"
+    },
+    {
+      "run_id": "historical100_six_retuned_v4",
+      "dataset": "pmlb_collins",
+      "outer": "outer_5",
+      "backup": "repair_backups/odt_labels_1794820864156013484/runs/pmlb_collins/odt/outer_5"
+    },
+    {
+      "run_id": "historical100_six_retuned_v4",
+      "dataset": "pmlb_collins",
+      "outer": "outer_13",
+      "backup": "repair_backups/odt_labels_1794820864156013484/runs/pmlb_collins/odt/outer_13"
+    },
+    {
+      "run_id": "historical100_six_retuned_v4",
+      "dataset": "pmlb_collins",
+      "outer": "outer_7",
+      "backup": "repair_backups/odt_labels_1794820864156013484/runs/pmlb_collins/odt/outer_7"
+    },
+    {
+      "run_id": "historical100_six_retuned_v4",
+      "dataset": "pmlb_collins",
+      "outer": "outer_11",
+      "backup": "repair_backups/odt_labels_1794820864156013484/runs/pmlb_collins/odt/outer_11"
+    },
+    {
+      "run_id": "historical100_six_retuned_v4",
+      "dataset": "pmlb_collins",
+      "outer": "outer_9",
+      "backup": "repair_backups/odt_labels_1794820864156013484/runs/pmlb_collins/odt/outer_9"
+    },
+    {
+      "run_id": "historical100_six_retuned_v4",
+      "dataset": "pmlb_collins",
+      "outer": "outer_8",
+      "backup": "repair_backups/odt_labels_1794820864156013484/runs/pmlb_collins/odt/outer_8"
+    },
+    {
+      "run_id": "historical100_six_retuned_v4",
+      "dataset": "pmlb_collins",
+      "outer": "outer_3",
+      "backup": "repair_backups/odt_labels_1794820864156013484/runs/pmlb_collins/odt/outer_3"
+    },
+    {
+      "run_id": "historical100_six_retuned_v4",
+      "dataset": "pmlb_soybean",
+      "outer": "outer_4",
+      "backup": "repair_backups/odt_labels_1794820864156013484/runs/pmlb_soybean/odt/outer_4"
+    },
+    {
+      "run_id": "historical100_six_retuned_v4",
+      "dataset": "pmlb_soybean",
+      "outer": "outer_6",
+      "backup": "repair_backups/odt_labels_1794820864156013484/runs/pmlb_soybean/odt/outer_6"
+    },
+    {
+      "run_id": "historical100_six_retuned_v4",
+      "dataset": "pmlb_soybean",
+      "outer": "outer_14",
+      "backup": "repair_backups/odt_labels_1794820864156013484/runs/pmlb_soybean/odt/outer_14"
+    },
+    {
+      "run_id": "historical100_six_retuned_v4",
+      "dataset": "pmlb_soybean",
+      "outer": "outer_10",
+      "backup": "repair_backups/odt_labels_1794820864156013484/runs/pmlb_soybean/odt/outer_10"
+    },
+    {
+      "run_id": "historical100_six_retuned_v4",
+      "dataset": "pmlb_soybean",
+      "outer": "outer_1",
+      "backup": "repair_backups/odt_labels_1794820864156013484/runs/pmlb_soybean/odt/outer_1"
+    },
+    {
+      "run_id": "historical100_six_retuned_v4",
+      "dataset": "pmlb_soybean",
+      "outer": "outer_2",
+      "backup": "repair_backups/odt_labels_1794820864156013484/runs/pmlb_soybean/odt/outer_2"
+    },
+    {
+      "run_id": "historical100_six_retuned_v4",
+      "dataset": "pmlb_soybean",
+      "outer": "outer_0",
+      "backup": "repair_backups/odt_labels_1794820864156013484/runs/pmlb_soybean/odt/outer_0"
+    },
+    {
+      "run_id": "historical100_six_retuned_v4",
+      "dataset": "pmlb_soybean",
+      "outer": "outer_12",
+      "backup": "repair_backups/odt_labels_1794820864156013484/runs/pmlb_soybean/odt/outer_12"
+    },
+    {
+      "run_id": "historical100_six_retuned_v4",
+      "dataset": "pmlb_soybean",
+      "outer": "outer_5",
+      "backup": "repair_backups/odt_labels_1794820864156013484/runs/pmlb_soybean/odt/outer_5"
+    },
+    {
+      "run_id": "historical100_six_retuned_v4",
+      "dataset": "pmlb_soybean",
+      "outer": "outer_13",
+      "backup": "repair_backups/odt_labels_1794820864156013484/runs/pmlb_soybean/odt/outer_13"
+    },
+    {
+      "run_id": "historical100_six_retuned_v4",
+      "dataset": "pmlb_soybean",
+      "outer": "outer_7",
+      "backup": "repair_backups/odt_labels_1794820864156013484/runs/pmlb_soybean/odt/outer_7"
+    },
+    {
+      "run_id": "historical100_six_retuned_v4",
+      "dataset": "pmlb_soybean",
+      "outer": "outer_11",
+      "backup": "repair_backups/odt_labels_1794820864156013484/runs/pmlb_soybean/odt/outer_11"
+    },
+    {
+      "run_id": "historical100_six_retuned_v4",
+      "dataset": "pmlb_soybean",
+      "outer": "outer_9",
+      "backup": "repair_backups/odt_labels_1794820864156013484/runs/pmlb_soybean/odt/outer_9"
+    },
+    {
+      "run_id": "historical100_six_retuned_v4",
+      "dataset": "pmlb_soybean",
+      "outer": "outer_8",
+      "backup": "repair_backups/odt_labels_1794820864156013484/runs/pmlb_soybean/odt/outer_8"
+    },
+    {
+      "run_id": "historical100_six_retuned_v4",
+      "dataset": "pmlb_soybean",
+      "outer": "outer_3",
+      "backup": "repair_backups/odt_labels_1794820864156013484/runs/pmlb_soybean/odt/outer_3"
+    },
+    {
+      "run_id": "historical100_six_retuned_v4",
+      "dataset": "pmlb_vowel",
+      "outer": "outer_4",
+      "backup": "repair_backups/odt_labels_1794820864156013484/runs/pmlb_vowel/odt/outer_4"
+    },
+    {
+      "run_id": "historical100_six_retuned_v4",
+      "dataset": "pmlb_vowel",
+      "outer": "outer_6",
+      "backup": "repair_backups/odt_labels_1794820864156013484/runs/pmlb_vowel/odt/outer_6"
+    },
+    {
+      "run_id": "historical100_six_retuned_v4",
+      "dataset": "pmlb_vowel",
+      "outer": "outer_14",
+      "backup": "repair_backups/odt_labels_1794820864156013484/runs/pmlb_vowel/odt/outer_14"
+    },
+    {
+      "run_id": "historical100_six_retuned_v4",
+      "dataset": "pmlb_vowel",
+      "outer": "outer_10",
+      "backup": "repair_backups/odt_labels_1794820864156013484/runs/pmlb_vowel/odt/outer_10"
+    },
+    {
+      "run_id": "historical100_six_retuned_v4",
+      "dataset": "pmlb_vowel",
+      "outer": "outer_1",
+      "backup": "repair_backups/odt_labels_1794820864156013484/runs/pmlb_vowel/odt/outer_1"
+    },
+    {
+      "run_id": "historical100_six_retuned_v4",
+      "dataset": "pmlb_vowel",
+      "outer": "outer_2",
+      "backup": "repair_backups/odt_labels_1794820864156013484/runs/pmlb_vowel/odt/outer_2"
+    },
+    {
+      "run_id": "historical100_six_retuned_v4",
+      "dataset": "pmlb_vowel",
+      "outer": "outer_0",
+      "backup": "repair_backups/odt_labels_1794820864156013484/runs/pmlb_vowel/odt/outer_0"
+    },
+    {
+      "run_id": "historical100_six_retuned_v4",
+      "dataset": "pmlb_vowel",
+      "outer": "outer_12",
+      "backup": "repair_backups/odt_labels_1794820864156013484/runs/pmlb_vowel/odt/outer_12"
+    },
+    {
+      "run_id": "historical100_six_retuned_v4",
+      "dataset": "pmlb_vowel",
+      "outer": "outer_5",
+      "backup": "repair_backups/odt_labels_1794820864156013484/runs/pmlb_vowel/odt/outer_5"
+    },
+    {
+      "run_id": "historical100_six_retuned_v4",
+      "dataset": "pmlb_vowel",
+      "outer": "outer_13",
+      "backup": "repair_backups/odt_labels_1794820864156013484/runs/pmlb_vowel/odt/outer_13"
+    },
+    {
+      "run_id": "historical100_six_retuned_v4",
+      "dataset": "pmlb_vowel",
+      "outer": "outer_7",
+      "backup": "repair_backups/odt_labels_1794820864156013484/runs/pmlb_vowel/odt/outer_7"
+    },
+    {
+      "run_id": "historical100_six_retuned_v4",
+      "dataset": "pmlb_vowel",
+      "outer": "outer_11",
+      "backup": "repair_backups/odt_labels_1794820864156013484/runs/pmlb_vowel/odt/outer_11"
+    },
+    {
+      "run_id": "historical100_six_retuned_v4",
+      "dataset": "pmlb_vowel",
+      "outer": "outer_9",
+      "backup": "repair_backups/odt_labels_1794820864156013484/runs/pmlb_vowel/odt/outer_9"
+    },
+    {
+      "run_id": "historical100_six_retuned_v4",
+      "dataset": "pmlb_vowel",
+      "outer": "outer_8",
+      "backup": "repair_backups/odt_labels_1794820864156013484/runs/pmlb_vowel/odt/outer_8"
+    },
+    {
+      "run_id": "historical100_six_retuned_v4",
+      "dataset": "pmlb_vowel",
+      "outer": "outer_3",
+      "backup": "repair_backups/odt_labels_1794820864156013484/runs/pmlb_vowel/odt/outer_3"
+    },
+    {
+      "run_id": "historical100_six_retuned_v4",
+      "dataset": "pmlb_letter",
+      "outer": "outer_4",
+      "backup": "repair_backups/odt_labels_1794820864156013484/runs/pmlb_letter/odt/outer_4"
+    },
+    {
+      "run_id": "historical100_six_retuned_v4",
+      "dataset": "pmlb_letter",
+      "outer": "outer_6",
+      "backup": "repair_backups/odt_labels_1794820864156013484/runs/pmlb_letter/odt/outer_6"
+    },
+    {
+      "run_id": "historical100_six_retuned_v4",
+      "dataset": "pmlb_letter",
+      "outer": "outer_14",
+      "backup": "repair_backups/odt_labels_1794820864156013484/runs/pmlb_letter/odt/outer_14"
+    },
+    {
+      "run_id": "historical100_six_retuned_v4",
+      "dataset": "pmlb_letter",
+      "outer": "outer_10",
+      "backup": "repair_backups/odt_labels_1794820864156013484/runs/pmlb_letter/odt/outer_10"
+    },
+    {
+      "run_id": "historical100_six_retuned_v4",
+      "dataset": "pmlb_letter",
+      "outer": "outer_1",
+      "backup": "repair_backups/odt_labels_1794820864156013484/runs/pmlb_letter/odt/outer_1"
+    },
+    {
+      "run_id": "historical100_six_retuned_v4",
+      "dataset": "pmlb_letter",
+      "outer": "outer_2",
+      "backup": "repair_backups/odt_labels_1794820864156013484/runs/pmlb_letter/odt/outer_2"
+    },
+    {
+      "run_id": "historical100_six_retuned_v4",
+      "dataset": "pmlb_letter",
+      "outer": "outer_0",
+      "backup": "repair_backups/odt_labels_1794820864156013484/runs/pmlb_letter/odt/outer_0"
+    },
+    {
+      "run_id": "historical100_six_retuned_v4",
+      "dataset": "pmlb_letter",
+      "outer": "outer_12",
+      "backup": "repair_backups/odt_labels_1794820864156013484/runs/pmlb_letter/odt/outer_12"
+    },
+    {
+      "run_id": "historical100_six_retuned_v4",
+      "dataset": "pmlb_letter",
+      "outer": "outer_5",
+      "backup": "repair_backups/odt_labels_1794820864156013484/runs/pmlb_letter/odt/outer_5"
+    },
+    {
+      "run_id": "historical100_six_retuned_v4",
+      "dataset": "pmlb_letter",
+      "outer": "outer_13",
+      "backup": "repair_backups/odt_labels_1794820864156013484/runs/pmlb_letter/odt/outer_13"
+    },
+    {
+      "run_id": "historical100_six_retuned_v4",
+      "dataset": "pmlb_letter",
+      "outer": "outer_7",
+      "backup": "repair_backups/odt_labels_1794820864156013484/runs/pmlb_letter/odt/outer_7"
+    },
+    {
+      "run_id": "historical100_six_retuned_v4",
+      "dataset": "pmlb_letter",
+      "outer": "outer_11",
+      "backup": "repair_backups/odt_labels_1794820864156013484/runs/pmlb_letter/odt/outer_11"
+    },
+    {
+      "run_id": "historical100_six_retuned_v4",
+      "dataset": "pmlb_letter",
+      "outer": "outer_9",
+      "backup": "repair_backups/odt_labels_1794820864156013484/runs/pmlb_letter/odt/outer_9"
+    },
+    {
+      "run_id": "historical100_six_retuned_v4",
+      "dataset": "pmlb_letter",
+      "outer": "outer_8",
+      "backup": "repair_backups/odt_labels_1794820864156013484/runs/pmlb_letter/odt/outer_8"
+    },
+    {
+      "run_id": "historical100_six_retuned_v4",
+      "dataset": "pmlb_letter",
+      "outer": "outer_3",
+      "backup": "repair_backups/odt_labels_1794820864156013484/runs/pmlb_letter/odt/outer_3"
+    },
+    {
+      "run_id": "historical100_six_retuned_v4",
+      "dataset": "pmlb_texture",
+      "outer": "outer_4",
+      "backup": "repair_backups/odt_labels_1794820864156013484/runs/pmlb_texture/odt/outer_4"
+    },
+    {
+      "run_id": "historical100_six_retuned_v4",
+      "dataset": "pmlb_texture",
+      "outer": "outer_6",
+      "backup": "repair_backups/odt_labels_1794820864156013484/runs/pmlb_texture/odt/outer_6"
+    },
+    {
+      "run_id": "historical100_six_retuned_v4",
+      "dataset": "pmlb_texture",
+      "outer": "outer_14",
+      "backup": "repair_backups/odt_labels_1794820864156013484/runs/pmlb_texture/odt/outer_14"
+    },
+    {
+      "run_id": "historical100_six_retuned_v4",
+      "dataset": "pmlb_texture",
+      "outer": "outer_10",
+      "backup": "repair_backups/odt_labels_1794820864156013484/runs/pmlb_texture/odt/outer_10"
+    },
+    {
+      "run_id": "historical100_six_retuned_v4",
+      "dataset": "pmlb_texture",
+      "outer": "outer_1",
+      "backup": "repair_backups/odt_labels_1794820864156013484/runs/pmlb_texture/odt/outer_1"
+    },
+    {
+      "run_id": "historical100_six_retuned_v4",
+      "dataset": "pmlb_texture",
+      "outer": "outer_2",
+      "backup": "repair_backups/odt_labels_1794820864156013484/runs/pmlb_texture/odt/outer_2"
+    },
+    {
+      "run_id": "historical100_six_retuned_v4",
+      "dataset": "pmlb_texture",
+      "outer": "outer_0",
+      "backup": "repair_backups/odt_labels_1794820864156013484/runs/pmlb_texture/odt/outer_0"
+    },
+    {
+      "run_id": "historical100_six_retuned_v4",
+      "dataset": "pmlb_texture",
+      "outer": "outer_12",
+      "backup": "repair_backups/odt_labels_1794820864156013484/runs/pmlb_texture/odt/outer_12"
+    },
+    {
+      "run_id": "historical100_six_retuned_v4",
+      "dataset": "pmlb_texture",
+      "outer": "outer_5",
+      "backup": "repair_backups/odt_labels_1794820864156013484/runs/pmlb_texture/odt/outer_5"
+    },
+    {
+      "run_id": "historical100_six_retuned_v4",
+      "dataset": "pmlb_texture",
+      "outer": "outer_13",
+      "backup": "repair_backups/odt_labels_1794820864156013484/runs/pmlb_texture/odt/outer_13"
+    },
+    {
+      "run_id": "historical100_six_retuned_v4",
+      "dataset": "pmlb_texture",
+      "outer": "outer_7",
+      "backup": "repair_backups/odt_labels_1794820864156013484/runs/pmlb_texture/odt/outer_7"
+    },
+    {
+      "run_id": "historical100_six_retuned_v4",
+      "dataset": "pmlb_texture",
+      "outer": "outer_11",
+      "backup": "repair_backups/odt_labels_1794820864156013484/runs/pmlb_texture/odt/outer_11"
+    },
+    {
+      "run_id": "historical100_six_retuned_v4",
+      "dataset": "pmlb_texture",
+      "outer": "outer_9",
+      "backup": "repair_backups/odt_labels_1794820864156013484/runs/pmlb_texture/odt/outer_9"
+    },
+    {
+      "run_id": "historical100_six_retuned_v4",
+      "dataset": "pmlb_texture",
+      "outer": "outer_8",
+      "backup": "repair_backups/odt_labels_1794820864156013484/runs/pmlb_texture/odt/outer_8"
+    },
+    {
+      "run_id": "historical100_six_retuned_v4",
+      "dataset": "pmlb_texture",
+      "outer": "outer_3",
+      "backup": "repair_backups/odt_labels_1794820864156013484/runs/pmlb_texture/odt/outer_3"
+    },
+    {
+      "run_id": "historical100_six_retuned_v4",
+      "dataset": "pmlb_movement_libras",
+      "outer": "outer_4",
+      "backup": "repair_backups/odt_labels_1794820864156013484/runs/pmlb_movement_libras/odt/outer_4"
+    },
+    {
+      "run_id": "historical100_six_retuned_v4",
+      "dataset": "pmlb_movement_libras",
+      "outer": "outer_6",
+      "backup": "repair_backups/odt_labels_1794820864156013484/runs/pmlb_movement_libras/odt/outer_6"
+    },
+    {
+      "run_id": "historical100_six_retuned_v4",
+      "dataset": "pmlb_movement_libras",
+      "outer": "outer_14",
+      "backup": "repair_backups/odt_labels_1794820864156013484/runs/pmlb_movement_libras/odt/outer_14"
+    },
+    {
+      "run_id": "historical100_six_retuned_v4",
+      "dataset": "pmlb_movement_libras",
+      "outer": "outer_10",
+      "backup": "repair_backups/odt_labels_1794820864156013484/runs/pmlb_movement_libras/odt/outer_10"
+    },
+    {
+      "run_id": "historical100_six_retuned_v4",
+      "dataset": "pmlb_movement_libras",
+      "outer": "outer_1",
+      "backup": "repair_backups/odt_labels_1794820864156013484/runs/pmlb_movement_libras/odt/outer_1"
+    },
+    {
+      "run_id": "historical100_six_retuned_v4",
+      "dataset": "pmlb_movement_libras",
+      "outer": "outer_2",
+      "backup": "repair_backups/odt_labels_1794820864156013484/runs/pmlb_movement_libras/odt/outer_2"
+    },
+    {
+      "run_id": "historical100_six_retuned_v4",
+      "dataset": "pmlb_movement_libras",
+      "outer": "outer_0",
+      "backup": "repair_backups/odt_labels_1794820864156013484/runs/pmlb_movement_libras/odt/outer_0"
+    },
+    {
+      "run_id": "historical100_six_retuned_v4",
+      "dataset": "pmlb_movement_libras",
+      "outer": "outer_12",
+      "backup": "repair_backups/odt_labels_1794820864156013484/runs/pmlb_movement_libras/odt/outer_12"
+    },
+    {
+      "run_id": "historical100_six_retuned_v4",
+      "dataset": "pmlb_movement_libras",
+      "outer": "outer_5",
+      "backup": "repair_backups/odt_labels_1794820864156013484/runs/pmlb_movement_libras/odt/outer_5"
+    },
+    {
+      "run_id": "historical100_six_retuned_v4",
+      "dataset": "pmlb_movement_libras",
+      "outer": "outer_13",
+      "backup": "repair_backups/odt_labels_1794820864156013484/runs/pmlb_movement_libras/odt/outer_13"
+    },
+    {
+      "run_id": "historical100_six_retuned_v4",
+      "dataset": "pmlb_movement_libras",
+      "outer": "outer_7",
+      "backup": "repair_backups/odt_labels_1794820864156013484/runs/pmlb_movement_libras/odt/outer_7"
+    },
+    {
+      "run_id": "historical100_six_retuned_v4",
+      "dataset": "pmlb_movement_libras",
+      "outer": "outer_11",
+      "backup": "repair_backups/odt_labels_1794820864156013484/runs/pmlb_movement_libras/odt/outer_11"
+    },
+    {
+      "run_id": "historical100_six_retuned_v4",
+      "dataset": "pmlb_movement_libras",
+      "outer": "outer_9",
+      "backup": "repair_backups/odt_labels_1794820864156013484/runs/pmlb_movement_libras/odt/outer_9"
+    },
+    {
+      "run_id": "historical100_six_retuned_v4",
+      "dataset": "pmlb_movement_libras",
+      "outer": "outer_8",
+      "backup": "repair_backups/odt_labels_1794820864156013484/runs/pmlb_movement_libras/odt/outer_8"
+    },
+    {
+      "run_id": "historical100_six_retuned_v4",
+      "dataset": "pmlb_movement_libras",
+      "outer": "outer_3",
+      "backup": "repair_backups/odt_labels_1794820864156013484/runs/pmlb_movement_libras/odt/outer_3"
+    }
+  ],
+  "datasets_requiring_rerun": [
+    "pmlb_collins",
+    "pmlb_letter",
+    "pmlb_movement_libras",
+    "pmlb_soybean",
+    "pmlb_texture",
+    "pmlb_vowel"
+  ],
+  "code_backup": "/root/workspace/opns_cart_evaluation_v4_checked_20261113/runtime/code_fix_backups/odt_labels_1794820864156013484"
+}

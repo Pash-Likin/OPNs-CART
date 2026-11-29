@@ -1,0 +1,46 @@
+{
+  "source_runs": {
+    "fast_exact": "classification_w32",
+    "cart_gini": "classification_w32",
+    "cart_ccp": "classification_w32",
+    "shape2cart": "classification_w32",
+    "odt": "classification_w32",
+    "cart_elc": "elc_budgeted_24_w32"
+  },
+  "combined_holm_tests": 10,
+  "workers": 32,
+  "timing": "Each comparison uses fit times from the run that supplied its comparator.",
+  "identical_cross_run_nested_split_contents": 24,
+  "identical_cross_run_fast_exact_outer_label_vectors": 360,
+  "independent_confirmation_established": false,
+  "results_kind": "combined readback from two Linux runs",
+  "archives": [
+    {
+      "name": "opns_cart_results_w32_20261125_115406.tar.gz",
+      "sha256": "944e725d111a40cc6dcdf9fee816f1f51437526be590469bb1d7a272ad9ccd1c",
+      "regular_files": 506419
+    },
+    {
+      "name": "opns_cart_elc_budgeted_24_w32_20261125_123803.tar.gz",
+      "sha256": "183872498e11883c72f7ea1df27efe4f0667ce3648414fe38ebe610f8d8f494b",
+      "regular_files": 52957
+    }
+  ],
+  "on_disk_checks": {
+    "run_directories": 6,
+    "split_files_matched_to_source_run_protocol": 144,
+    "full_archive_file_count": 559376
+  },
+  "source_variant_ids": {
+    "cart_elc": "cart_elc_budgeted"
+  },
+  "classification_report": {
+    "status": "COMPLETE",
+    "datasets": 24,
+    "methods": 6,
+    "completed_outer_folds": 2160,
+    "planned_outer_folds": 2160,
+    "elc_plane_budget_per_node": 2048
+  },
+  "archived_source_manifest_sha256": "254f54dfa3cab77322ea2009a43d2b41ef1e504f5d27bf71d83cf854f21afa68"
+}

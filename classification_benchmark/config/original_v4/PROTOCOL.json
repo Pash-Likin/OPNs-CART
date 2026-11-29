@@ -1,0 +1,2145 @@
+{
+  "schema": "pairing_trials_v3_all_baselines",
+  "profile": "retuned",
+  "datasets": [
+    "breast_cancer",
+    "wine",
+    "iris",
+    "digits",
+    "ionosphere",
+    "sonar",
+    "pmlb_appendicitis",
+    "pmlb_backache",
+    "pmlb_balance_scale",
+    "pmlb_biomed",
+    "pmlb_breast_cancer",
+    "pmlb_breast_cancer_wisconsin_original",
+    "pmlb_bupa",
+    "pmlb_car_evaluation",
+    "pmlb_cloud",
+    "pmlb_collins",
+    "pmlb_congressional_voting_records",
+    "pmlb_contraceptive_method",
+    "pmlb_credit_approval_australia",
+    "pmlb_credit_approval_germany",
+    "pmlb_dermatology",
+    "pmlb_ecoli",
+    "pmlb_flags",
+    "pmlb_glass2",
+    "pmlb_haberman",
+    "pmlb_hayes_roth",
+    "pmlb_heart_disease_cleveland",
+    "pmlb_hepatitis",
+    "pmlb_horse_colic_outcome",
+    "pmlb_irish",
+    "pmlb_lupus",
+    "pmlb_mfeat_morphological",
+    "pmlb_molecular_biology_promoters",
+    "pmlb_new_thyroid",
+    "pmlb_penguins",
+    "pmlb_postoperative_patient_data",
+    "pmlb_prnn_crabs",
+    "pmlb_profb",
+    "pmlb_saheart",
+    "pmlb_schizo",
+    "pmlb_soybean",
+    "pmlb_spectf",
+    "pmlb_tae",
+    "pmlb_tic_tac_toe",
+    "pmlb_tokyo1",
+    "pmlb_vehicle",
+    "pmlb_vowel",
+    "pmlb_wine_quality_red",
+    "pmlb_yeast",
+    "pmlb_analcatdata_asbestos",
+    "pmlb_spambase",
+    "pmlb_magic",
+    "pmlb_letter",
+    "pmlb_pendigits",
+    "pmlb_satimage",
+    "pmlb_segmentation",
+    "pmlb_mushroom",
+    "pmlb_chess",
+    "pmlb_churn",
+    "pmlb_ann_thyroid",
+    "pmlb_banana",
+    "pmlb_phoneme",
+    "pmlb_page_blocks",
+    "pmlb_splice",
+    "pmlb_texture",
+    "pmlb_coil2000",
+    "pmlb_titanic",
+    "pmlb_waveform_21",
+    "pmlb_ring",
+    "pmlb_twonorm",
+    "pmlb_movement_libras",
+    "pmlb_heart_disease_hungarian",
+    "pmlb_heart_disease_va_long_beach",
+    "pmlb_heart_disease_zurich",
+    "pmlb_cars",
+    "pmlb_clean1",
+    "pmlb_calendarDOW",
+    "pmlb_labor",
+    "pmlb_monk1",
+    "pmlb_monk2",
+    "pmlb_monk3",
+    "pmlb_led7",
+    "pmlb_Hill_Valley_with_noise",
+    "pmlb_analcatdata_aids",
+    "pmlb_analcatdata_authorship",
+    "pmlb_analcatdata_bankruptcy",
+    "pmlb_analcatdata_boxing1",
+    "pmlb_analcatdata_creditscore",
+    "pmlb_analcatdata_cyyoung8092",
+    "pmlb_analcatdata_dmft",
+    "pmlb_analcatdata_fraud",
+    "pmlb_analcatdata_germangss",
+    "pmlb_analcatdata_happiness",
+    "pmlb_analcatdata_japansolvent",
+    "pmlb_analcatdata_lawsuit",
+    "pmlb_confidence",
+    "pmlb_corral",
+    "pmlb_mofn_3_7_10",
+    "pmlb_mux6",
+    "pmlb_nursery"
+  ],
+  "variants": [
+    "fast_exact",
+    "cart_gini",
+    "cart_ccp",
+    "cart_elc",
+    "shape2cart",
+    "odt"
+  ],
+  "repeats": 5,
+  "variant_configurations": {
+    "fast_exact": [
+      {
+        "max_depth": 3,
+        "min_samples_leaf": 1,
+        "c_param": 2,
+        "rho_param": 0.5
+      },
+      {
+        "max_depth": 3,
+        "min_samples_leaf": 5,
+        "c_param": 2,
+        "rho_param": 0.5
+      },
+      {
+        "max_depth": 5,
+        "min_samples_leaf": 1,
+        "c_param": 2,
+        "rho_param": 0.5
+      },
+      {
+        "max_depth": 5,
+        "min_samples_leaf": 5,
+        "c_param": 2,
+        "rho_param": 0.5
+      },
+      {
+        "max_depth": 8,
+        "min_samples_leaf": 1,
+        "c_param": 2,
+        "rho_param": 0.5
+      },
+      {
+        "max_depth": 8,
+        "min_samples_leaf": 5,
+        "c_param": 2,
+        "rho_param": 0.5
+      }
+    ],
+    "cart_gini": [
+      {
+        "max_depth": 3,
+        "min_samples_leaf": 1,
+        "ccp_alpha": 0
+      },
+      {
+        "max_depth": 3,
+        "min_samples_leaf": 5,
+        "ccp_alpha": 0
+      },
+      {
+        "max_depth": 5,
+        "min_samples_leaf": 1,
+        "ccp_alpha": 0
+      },
+      {
+        "max_depth": 5,
+        "min_samples_leaf": 5,
+        "ccp_alpha": 0
+      },
+      {
+        "max_depth": 8,
+        "min_samples_leaf": 1,
+        "ccp_alpha": 0
+      },
+      {
+        "max_depth": 8,
+        "min_samples_leaf": 5,
+        "ccp_alpha": 0
+      }
+    ],
+    "cart_ccp": [
+      {
+        "max_depth": null,
+        "min_samples_leaf": 1,
+        "ccp_alpha": 0.0001
+      },
+      {
+        "max_depth": null,
+        "min_samples_leaf": 1,
+        "ccp_alpha": 0.001
+      },
+      {
+        "max_depth": null,
+        "min_samples_leaf": 1,
+        "ccp_alpha": 0.005
+      },
+      {
+        "max_depth": null,
+        "min_samples_leaf": 1,
+        "ccp_alpha": 0.01
+      },
+      {
+        "max_depth": null,
+        "min_samples_leaf": 1,
+        "ccp_alpha": 0.02
+      },
+      {
+        "max_depth": null,
+        "min_samples_leaf": 1,
+        "ccp_alpha": 0.05
+      }
+    ],
+    "cart_elc": [
+      {
+        "max_depth": 3,
+        "combinations": 1
+      },
+      {
+        "max_depth": 3,
+        "combinations": 2
+      },
+      {
+        "max_depth": 5,
+        "combinations": 1
+      },
+      {
+        "max_depth": 5,
+        "combinations": 2
+      },
+      {
+        "max_depth": 8,
+        "combinations": 1
+      },
+      {
+        "max_depth": 8,
+        "combinations": 2
+      }
+    ],
+    "shape2cart": [
+      {
+        "max_depth": 3,
+        "min_samples_leaf": 1,
+        "pairwise_candidates": 0.5,
+        "inner_max_depth": 3,
+        "inner_max_leaf_nodes": 8
+      },
+      {
+        "max_depth": 5,
+        "min_samples_leaf": 1,
+        "pairwise_candidates": 1,
+        "inner_max_depth": 3,
+        "inner_max_leaf_nodes": 8
+      },
+      {
+        "max_depth": 8,
+        "min_samples_leaf": 1,
+        "pairwise_candidates": 1,
+        "inner_max_depth": 3,
+        "inner_max_leaf_nodes": 8
+      },
+      {
+        "max_depth": 5,
+        "min_samples_leaf": 5,
+        "pairwise_candidates": 1,
+        "inner_max_depth": 3,
+        "inner_max_leaf_nodes": 8
+      },
+      {
+        "max_depth": 5,
+        "min_samples_leaf": 1,
+        "pairwise_candidates": 0.5,
+        "inner_max_depth": 5,
+        "inner_max_leaf_nodes": 32
+      },
+      {
+        "max_depth": 8,
+        "min_samples_leaf": 5,
+        "pairwise_candidates": 1,
+        "inner_max_depth": 5,
+        "inner_max_leaf_nodes": 32
+      }
+    ],
+    "odt": [
+      {
+        "max_depth": 3,
+        "min_samples_leaf": 5,
+        "lambda": "log",
+        "projection_model": "PPR",
+        "numProj": 1
+      },
+      {
+        "max_depth": 5,
+        "min_samples_leaf": 5,
+        "lambda": "log",
+        "projection_model": "PPR",
+        "numProj": 3
+      },
+      {
+        "max_depth": 8,
+        "min_samples_leaf": 5,
+        "lambda": "log",
+        "projection_model": "PPR",
+        "numProj": 5
+      },
+      {
+        "max_depth": 5,
+        "min_samples_leaf": 2,
+        "lambda": 0,
+        "projection_model": "PPR",
+        "numProj": 3
+      },
+      {
+        "max_depth": 5,
+        "min_samples_leaf": 5,
+        "lambda": "log",
+        "projection_model": "Log",
+        "numProj": 3
+      },
+      {
+        "max_depth": 8,
+        "min_samples_leaf": 2,
+        "lambda": 0,
+        "projection_model": "Log",
+        "numProj": 5
+      }
+    ]
+  },
+  "selection_metric": "accuracy",
+  "reported_metrics": [
+    "accuracy",
+    "macro_f1",
+    "weighted_f1"
+  ],
+  "reference_variant": "fast_exact",
+  "cohort": "historical100",
+  "cohort_role": "full_historically_exposed_development",
+  "cohort_binding": "1e84e53125769a972b54cdfb460e3bb82342a17856eca6fb085eac75ffeda9d7",
+  "data_files": {
+    "breast_cancer": "cohorts/historical100/data/breast_cancer.npz",
+    "wine": "cohorts/historical100/data/wine.npz",
+    "iris": "cohorts/historical100/data/iris.npz",
+    "digits": "data/digits.npz",
+    "ionosphere": "data/ionosphere.npz",
+    "sonar": "cohorts/historical100/data/sonar.npz",
+    "pmlb_appendicitis": "cohorts/historical100/data/pmlb_appendicitis.npz",
+    "pmlb_backache": "cohorts/historical100/data/pmlb_backache.npz",
+    "pmlb_balance_scale": "cohorts/historical100/data/pmlb_balance_scale.npz",
+    "pmlb_biomed": "data/pmlb_biomed.npz",
+    "pmlb_breast_cancer": "cohorts/historical100/data/pmlb_breast_cancer.npz",
+    "pmlb_breast_cancer_wisconsin_original": "data/pmlb_breast_cancer_wisconsin_original.npz",
+    "pmlb_bupa": "cohorts/historical100/data/pmlb_bupa.npz",
+    "pmlb_car_evaluation": "cohorts/historical100/data/pmlb_car_evaluation.npz",
+    "pmlb_cloud": "cohorts/historical100/data/pmlb_cloud.npz",
+    "pmlb_collins": "cohorts/historical100/data/pmlb_collins.npz",
+    "pmlb_congressional_voting_records": "data/pmlb_congressional_voting_records.npz",
+    "pmlb_contraceptive_method": "cohorts/historical100/data/pmlb_contraceptive_method.npz",
+    "pmlb_credit_approval_australia": "data/pmlb_credit_approval_australia.npz",
+    "pmlb_credit_approval_germany": "cohorts/historical100/data/pmlb_credit_approval_germany.npz",
+    "pmlb_dermatology": "cohorts/historical100/data/pmlb_dermatology.npz",
+    "pmlb_ecoli": "cohorts/historical100/data/pmlb_ecoli.npz",
+    "pmlb_flags": "cohorts/historical100/data/pmlb_flags.npz",
+    "pmlb_glass2": "data/pmlb_glass2.npz",
+    "pmlb_haberman": "cohorts/historical100/data/pmlb_haberman.npz",
+    "pmlb_hayes_roth": "data/pmlb_hayes_roth.npz",
+    "pmlb_heart_disease_cleveland": "data/pmlb_heart_disease_cleveland.npz",
+    "pmlb_hepatitis": "cohorts/historical100/data/pmlb_hepatitis.npz",
+    "pmlb_horse_colic_outcome": "data/pmlb_horse_colic_outcome.npz",
+    "pmlb_irish": "cohorts/historical100/data/pmlb_irish.npz",
+    "pmlb_lupus": "cohorts/historical100/data/pmlb_lupus.npz",
+    "pmlb_mfeat_morphological": "data/pmlb_mfeat_morphological.npz",
+    "pmlb_molecular_biology_promoters": "cohorts/historical100/data/pmlb_molecular_biology_promoters.npz",
+    "pmlb_new_thyroid": "cohorts/historical100/data/pmlb_new_thyroid.npz",
+    "pmlb_penguins": "cohorts/historical100/data/pmlb_penguins.npz",
+    "pmlb_postoperative_patient_data": "cohorts/historical100/data/pmlb_postoperative_patient_data.npz",
+    "pmlb_prnn_crabs": "cohorts/historical100/data/pmlb_prnn_crabs.npz",
+    "pmlb_profb": "data/pmlb_profb.npz",
+    "pmlb_saheart": "cohorts/historical100/data/pmlb_saheart.npz",
+    "pmlb_schizo": "cohorts/historical100/data/pmlb_schizo.npz",
+    "pmlb_soybean": "cohorts/historical100/data/pmlb_soybean.npz",
+    "pmlb_spectf": "cohorts/historical100/data/pmlb_spectf.npz",
+    "pmlb_tae": "cohorts/historical100/data/pmlb_tae.npz",
+    "pmlb_tic_tac_toe": "cohorts/historical100/data/pmlb_tic_tac_toe.npz",
+    "pmlb_tokyo1": "data/pmlb_tokyo1.npz",
+    "pmlb_vehicle": "cohorts/historical100/data/pmlb_vehicle.npz",
+    "pmlb_vowel": "cohorts/historical100/data/pmlb_vowel.npz",
+    "pmlb_wine_quality_red": "data/pmlb_wine_quality_red.npz",
+    "pmlb_yeast": "data/pmlb_yeast.npz",
+    "pmlb_analcatdata_asbestos": "cohorts/historical100/data/pmlb_analcatdata_asbestos.npz",
+    "pmlb_spambase": "data/pmlb_spambase.npz",
+    "pmlb_magic": "data/pmlb_magic.npz",
+    "pmlb_letter": "cohorts/historical100/data/pmlb_letter.npz",
+    "pmlb_pendigits": "cohorts/historical100/data/pmlb_pendigits.npz",
+    "pmlb_satimage": "data/pmlb_satimage.npz",
+    "pmlb_segmentation": "cohorts/historical100/data/pmlb_segmentation.npz",
+    "pmlb_mushroom": "cohorts/historical100/data/pmlb_mushroom.npz",
+    "pmlb_chess": "data/pmlb_chess.npz",
+    "pmlb_churn": "data/pmlb_churn.npz",
+    "pmlb_ann_thyroid": "data/pmlb_ann_thyroid.npz",
+    "pmlb_banana": "data/pmlb_banana.npz",
+    "pmlb_phoneme": "data/pmlb_phoneme.npz",
+    "pmlb_page_blocks": "data/pmlb_page_blocks.npz",
+    "pmlb_splice": "cohorts/historical100/data/pmlb_splice.npz",
+    "pmlb_texture": "cohorts/historical100/data/pmlb_texture.npz",
+    "pmlb_coil2000": "data/pmlb_coil2000.npz",
+    "pmlb_titanic": "data/pmlb_titanic.npz",
+    "pmlb_waveform_21": "cohorts/historical100/data/pmlb_waveform_21.npz",
+    "pmlb_ring": "cohorts/historical100/data/pmlb_ring.npz",
+    "pmlb_twonorm": "cohorts/historical100/data/pmlb_twonorm.npz",
+    "pmlb_movement_libras": "cohorts/historical100/data/pmlb_movement_libras.npz",
+    "pmlb_heart_disease_hungarian": "cohorts/historical100/data/pmlb_heart_disease_hungarian.npz",
+    "pmlb_heart_disease_va_long_beach": "cohorts/historical100/data/pmlb_heart_disease_va_long_beach.npz",
+    "pmlb_heart_disease_zurich": "cohorts/historical100/data/pmlb_heart_disease_zurich.npz",
+    "pmlb_cars": "cohorts/historical100/data/pmlb_cars.npz",
+    "pmlb_clean1": "cohorts/historical100/data/pmlb_clean1.npz",
+    "pmlb_calendarDOW": "cohorts/historical100/data/pmlb_calendarDOW.npz",
+    "pmlb_labor": "cohorts/historical100/data/pmlb_labor.npz",
+    "pmlb_monk1": "cohorts/historical100/data/pmlb_monk1.npz",
+    "pmlb_monk2": "cohorts/historical100/data/pmlb_monk2.npz",
+    "pmlb_monk3": "cohorts/historical100/data/pmlb_monk3.npz",
+    "pmlb_led7": "cohorts/historical100/data/pmlb_led7.npz",
+    "pmlb_Hill_Valley_with_noise": "cohorts/historical100/data/pmlb_Hill_Valley_with_noise.npz",
+    "pmlb_analcatdata_aids": "cohorts/historical100/data/pmlb_analcatdata_aids.npz",
+    "pmlb_analcatdata_authorship": "cohorts/historical100/data/pmlb_analcatdata_authorship.npz",
+    "pmlb_analcatdata_bankruptcy": "cohorts/historical100/data/pmlb_analcatdata_bankruptcy.npz",
+    "pmlb_analcatdata_boxing1": "cohorts/historical100/data/pmlb_analcatdata_boxing1.npz",
+    "pmlb_analcatdata_creditscore": "cohorts/historical100/data/pmlb_analcatdata_creditscore.npz",
+    "pmlb_analcatdata_cyyoung8092": "cohorts/historical100/data/pmlb_analcatdata_cyyoung8092.npz",
+    "pmlb_analcatdata_dmft": "data/pmlb_analcatdata_dmft.npz",
+    "pmlb_analcatdata_fraud": "cohorts/historical100/data/pmlb_analcatdata_fraud.npz",
+    "pmlb_analcatdata_germangss": "data/pmlb_analcatdata_germangss.npz",
+    "pmlb_analcatdata_happiness": "cohorts/historical100/data/pmlb_analcatdata_happiness.npz",
+    "pmlb_analcatdata_japansolvent": "cohorts/historical100/data/pmlb_analcatdata_japansolvent.npz",
+    "pmlb_analcatdata_lawsuit": "data/pmlb_analcatdata_lawsuit.npz",
+    "pmlb_confidence": "cohorts/historical100/data/pmlb_confidence.npz",
+    "pmlb_corral": "cohorts/historical100/data/pmlb_corral.npz",
+    "pmlb_mofn_3_7_10": "cohorts/historical100/data/pmlb_mofn_3_7_10.npz",
+    "pmlb_mux6": "data/pmlb_mux6.npz",
+    "pmlb_nursery": "cohorts/historical100/data/pmlb_nursery.npz"
+  },
+  "dataset_metadata": {
+    "breast_cancer": {
+      "samples": 569,
+      "features": 30,
+      "classes": 2,
+      "class_axis": [
+        0,
+        1
+      ],
+      "sha256": "3910cedbd64f7afa649fce552c87c4cc692ac92d48d2f425b8c43b632d60407a",
+      "prior_exposure": "historically_evaluated",
+      "source_relative_path": "ablation_sci_20261031/data/audited/breast_cancer.npz",
+      "canonical_partition_sha256": "08df566390d4ea46a066ab0b5a24fe5135a3aa9d1cfcc8807e36de47e91e2946"
+    },
+    "wine": {
+      "samples": 178,
+      "features": 13,
+      "classes": 3,
+      "class_axis": [
+        0,
+        1,
+        2
+      ],
+      "sha256": "2075ce0b62013d3dbc47d8763af4cde3c1dd458778f62f7f4001192cd964c1d0",
+      "prior_exposure": "historically_evaluated",
+      "source_relative_path": "ablation_sci_20261031/data/audited/wine.npz",
+      "canonical_partition_sha256": "dd697a7d859f89e78158a6243adedbc0bbbfe2a93a75a15e0af23711e015913c"
+    },
+    "iris": {
+      "samples": 150,
+      "features": 4,
+      "classes": 3,
+      "class_axis": [
+        0,
+        1,
+        2
+      ],
+      "sha256": "f7160d18d189f80ec24e6c26ad1b36bc4eaa149847f216ed8dc3b38af19b5558",
+      "prior_exposure": "historically_evaluated",
+      "source_relative_path": "ablation_sci_20261031/data/audited/iris.npz",
+      "canonical_partition_sha256": "f01cea971dcbd56dd326ee063b08ec6e74692c5a97feb6e1089e52a50cd375d4"
+    },
+    "digits": {
+      "samples": 600,
+      "features": 64,
+      "classes": 10,
+      "class_axis": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "sha256": "337604823be5b1be8132df036f5eab00dc511fcb7ab6e4d5fdc2a597b16efaa5",
+      "prior_exposure": "historically_evaluated",
+      "source_relative_path": "ablation_sci_20261031/data/audited/digits.npz",
+      "canonical_partition_sha256": "cad18dc20143d736af51661ce68ba22fcf5b18d3ac22d748f4e4ff776a371c3a"
+    },
+    "ionosphere": {
+      "samples": 351,
+      "features": 34,
+      "classes": 2,
+      "class_axis": [
+        0,
+        1
+      ],
+      "sha256": "826e95ce8fa7cf2d1354d246600b50b423b3c8dc85d22ccfd3a0e4f654efe872",
+      "prior_exposure": "historically_evaluated",
+      "source_relative_path": "ablation_sci_20261031/data/audited/ionosphere.npz",
+      "canonical_partition_sha256": "273a21839dd54d817d01e00ea31d1e576bf66bb522d8fa72bc2776e6907ad753"
+    },
+    "sonar": {
+      "samples": 208,
+      "features": 60,
+      "classes": 2,
+      "class_axis": [
+        0,
+        1
+      ],
+      "sha256": "28d0b56473d8822f48cb1df2a1158da4ef15285a40329c6dc3fd00c396ec3015",
+      "prior_exposure": "historically_evaluated",
+      "source_relative_path": "ablation_sci_20261031/data/audited/sonar.npz",
+      "canonical_partition_sha256": "82711af69f783fd600f1798db7a199a62112ed13a253f89e7762f5a259515c72"
+    },
+    "pmlb_appendicitis": {
+      "samples": 106,
+      "features": 7,
+      "classes": 2,
+      "class_axis": [
+        0,
+        1
+      ],
+      "sha256": "fddfcaa4e85f4e3e063aecb0742d6684ce38433f6d26c8f657018b7c858c3054",
+      "prior_exposure": "historically_evaluated",
+      "source_relative_path": "ablation_sci_20261031/data/audited/pmlb_appendicitis.npz",
+      "canonical_partition_sha256": "da7f26fddeeb18bd63d52ab96a3ad748e31a1bce81b485e383a1105d20b5b57c"
+    },
+    "pmlb_backache": {
+      "samples": 180,
+      "features": 31,
+      "classes": 2,
+      "class_axis": [
+        0,
+        1
+      ],
+      "sha256": "86430f51cb73e9e270e7edd5d11c88e50a84d7070a875430ea3cceae5ef95b3f",
+      "prior_exposure": "historically_evaluated",
+      "source_relative_path": "ablation_sci_20261031/data/audited/pmlb_backache.npz",
+      "canonical_partition_sha256": "c3bcc05122a9c82fc174253d7a4dd3379321a469f8e5f6ab3aa5eb069b14a4eb"
+    },
+    "pmlb_balance_scale": {
+      "samples": 625,
+      "features": 4,
+      "classes": 3,
+      "class_axis": [
+        0,
+        1,
+        2
+      ],
+      "sha256": "7050011f0e3c1e6ca0d173a9e4d3531a7565c26562f8b691afbedab1e694b9af",
+      "prior_exposure": "historically_evaluated",
+      "source_relative_path": "ablation_sci_20261031/data/audited/pmlb_balance_scale.npz",
+      "canonical_partition_sha256": "748d4c92f2e553208b291dcc0292fefbcdac5338e372405e5a7ccebc994b61f8"
+    },
+    "pmlb_biomed": {
+      "samples": 209,
+      "features": 8,
+      "classes": 2,
+      "class_axis": [
+        0,
+        1
+      ],
+      "sha256": "b0c0b3503154ab7fdde326d4ec05c0260251eb1ea8556c6a2c269ba31e415a1e",
+      "prior_exposure": "historically_evaluated",
+      "source_relative_path": "ablation_sci_20261031/data/audited/pmlb_biomed.npz",
+      "canonical_partition_sha256": "e93cd8a54ae230e3899963d6f47ff67e22cdd22f23d24e0dac694b9b2b35f9b4"
+    },
+    "pmlb_breast_cancer": {
+      "samples": 286,
+      "features": 9,
+      "classes": 2,
+      "class_axis": [
+        0,
+        1
+      ],
+      "sha256": "98a44b30d62a654f01fc878a534068cbf9398c75e7c7dc4ce760caf6ed0954d5",
+      "prior_exposure": "historically_evaluated",
+      "source_relative_path": "ablation_sci_20261031/data/audited/pmlb_breast_cancer.npz",
+      "canonical_partition_sha256": "ff600c438698fbf391067d8624a4ccc079fca8d4eb9792d66a73007448827a0c"
+    },
+    "pmlb_breast_cancer_wisconsin_original": {
+      "samples": 699,
+      "features": 9,
+      "classes": 2,
+      "class_axis": [
+        0,
+        1
+      ],
+      "sha256": "55cb9dc842e039f035ef7874630e7550afb9c127ab684945d7e0c9f909fe5e68",
+      "prior_exposure": "historically_evaluated",
+      "source_relative_path": "ablation_sci_20261031/data/audited/pmlb_breast_cancer_wisconsin_original.npz",
+      "canonical_partition_sha256": "be2835853a9dcf58dcfd806140860cd629341fad3c4dd78831bf26ab6fff475d"
+    },
+    "pmlb_bupa": {
+      "samples": 345,
+      "features": 5,
+      "classes": 2,
+      "class_axis": [
+        0,
+        1
+      ],
+      "sha256": "f9ea5d14aec4c8ff54fa597e945b1d1ee897ff2ec09e28c27dc3822ee3e2e6f9",
+      "prior_exposure": "historically_evaluated",
+      "source_relative_path": "ablation_sci_20261031/data/audited/pmlb_bupa.npz",
+      "canonical_partition_sha256": "54b664f37cf0c94eec434b02e2ea0a72434748821efd149fbd1575e7d49e74f3"
+    },
+    "pmlb_car_evaluation": {
+      "samples": 1728,
+      "features": 6,
+      "classes": 4,
+      "class_axis": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "sha256": "46cb155d7ad14276bdc380c6982333c72e90f51e05948dd122e5a68e9049fdfa",
+      "prior_exposure": "historically_evaluated",
+      "source_relative_path": "ablation_sci_20261031/data/audited/pmlb_car_evaluation.npz",
+      "canonical_partition_sha256": "b1f5587d0b9a590ade1f3217ad340ad307a8a5b16b4f774575a3cd1babe6805e"
+    },
+    "pmlb_cloud": {
+      "samples": 108,
+      "features": 7,
+      "classes": 4,
+      "class_axis": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "sha256": "f79c17b75be99b36b26d82f9581507d75f7dcdb4cbd1148d3924b6672cca9817",
+      "prior_exposure": "historically_evaluated",
+      "source_relative_path": "ablation_sci_20261031/data/audited/pmlb_cloud.npz",
+      "canonical_partition_sha256": "e63438ed583dec54b157b93494b61bb3d63fad535e46a0a24652b30288f2bff9"
+    },
+    "pmlb_collins": {
+      "samples": 485,
+      "features": 23,
+      "classes": 13,
+      "class_axis": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "sha256": "f48c55e6ec1c63f9a22867bcdc0301d3536c35174779748d8ff55a71f7b2650d",
+      "prior_exposure": "historically_evaluated",
+      "source_relative_path": "ablation_sci_20261031/data/audited/pmlb_collins.npz",
+      "canonical_partition_sha256": "32bb36a7d85589f07e638410e699a7c9fe8d2c7d52f8184191ce3cc946144c03"
+    },
+    "pmlb_congressional_voting_records": {
+      "samples": 435,
+      "features": 16,
+      "classes": 2,
+      "class_axis": [
+        0,
+        1
+      ],
+      "sha256": "6ad5dc027e080867040d9583fe53a0e304f1e445cb57185d1464d3b2782eddb3",
+      "prior_exposure": "historically_evaluated",
+      "source_relative_path": "ablation_sci_20261031/data/audited/pmlb_congressional_voting_records.npz",
+      "canonical_partition_sha256": "1f81e4a963e5e3421e0ed14e0ee0cec3331fe9228dc74c49a86d6df96a6bbdbf"
+    },
+    "pmlb_contraceptive_method": {
+      "samples": 1473,
+      "features": 9,
+      "classes": 3,
+      "class_axis": [
+        0,
+        1,
+        2
+      ],
+      "sha256": "82e9c95c8ba04df6a60a3de38815013f47dd8121f625dd25ca6952dcc903a94d",
+      "prior_exposure": "historically_evaluated",
+      "source_relative_path": "ablation_sci_20261031/data/audited/pmlb_contraceptive_method.npz",
+      "canonical_partition_sha256": "2af937af33364d8a3d7fd92e7f8caba82dbbe107d238655329e1233940667020"
+    },
+    "pmlb_credit_approval_australia": {
+      "samples": 690,
+      "features": 15,
+      "classes": 2,
+      "class_axis": [
+        0,
+        1
+      ],
+      "sha256": "3b238f89509d9fa0e91ee2362219600b3380affc411ec87766f2bf2153fdefe7",
+      "prior_exposure": "historically_evaluated",
+      "source_relative_path": "ablation_sci_20261031/data/audited/pmlb_credit_approval_australia.npz",
+      "canonical_partition_sha256": "1493be03153ebfdc81f64eb839b86bf682bbd9a981c8d8aa9c7da702c40ee465"
+    },
+    "pmlb_credit_approval_germany": {
+      "samples": 1000,
+      "features": 20,
+      "classes": 2,
+      "class_axis": [
+        0,
+        1
+      ],
+      "sha256": "bf3d2df5a82f4c62a17460e0f90a66699f0ec09c85ed68bbf2f1491671bb9027",
+      "prior_exposure": "historically_evaluated",
+      "source_relative_path": "ablation_sci_20261031/data/audited/pmlb_credit_approval_germany.npz",
+      "canonical_partition_sha256": "e899856a916a4e45323b53aa9d22b20cc521584414766d446e471d3f8873d5e3"
+    },
+    "pmlb_dermatology": {
+      "samples": 366,
+      "features": 34,
+      "classes": 6,
+      "class_axis": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "sha256": "e364c662ec8751a1d3020fbf85177b6d762cff368b668df34e5fd57f81251336",
+      "prior_exposure": "historically_evaluated",
+      "source_relative_path": "ablation_sci_20261031/data/audited/pmlb_dermatology.npz",
+      "canonical_partition_sha256": "c25c5b6dc19f83d38c69297ce660634a7a747f0d993bb0b6eecad5c37e42d862"
+    },
+    "pmlb_ecoli": {
+      "samples": 327,
+      "features": 7,
+      "classes": 5,
+      "class_axis": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "sha256": "c8efba201768af358e6dd943b32344898f6491c903ce6925c074120cc06d1508",
+      "prior_exposure": "historically_evaluated",
+      "source_relative_path": "ablation_sci_20261031/data/audited/pmlb_ecoli.npz",
+      "canonical_partition_sha256": "9b33db9f2229604e7fd6c3a89d4dd3dfb74be5e8497570750d1f38d92530134d"
+    },
+    "pmlb_flags": {
+      "samples": 178,
+      "features": 43,
+      "classes": 5,
+      "class_axis": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "sha256": "dfd7c914005a2cf697bb0d517aab129b61cf4ac3eca1209951d097abe9b18791",
+      "prior_exposure": "historically_evaluated",
+      "source_relative_path": "ablation_sci_20261031/data/audited/pmlb_flags.npz",
+      "canonical_partition_sha256": "4db62d18083c592718c96b226d1189268b092c81e8a304e0413e6f5eb019622b"
+    },
+    "pmlb_glass2": {
+      "samples": 163,
+      "features": 9,
+      "classes": 2,
+      "class_axis": [
+        0,
+        1
+      ],
+      "sha256": "98ead68fecd2cb423f99d057b058d44e731b34759dba13484dbfa7381ea0f5ce",
+      "prior_exposure": "historically_evaluated",
+      "source_relative_path": "ablation_sci_20261031/data/audited/pmlb_glass2.npz",
+      "canonical_partition_sha256": "2ffb1153f1f9844e4eafa04b0a5b9e4f84fba1a071836b354a65d1f6396ae5c5"
+    },
+    "pmlb_haberman": {
+      "samples": 306,
+      "features": 3,
+      "classes": 2,
+      "class_axis": [
+        0,
+        1
+      ],
+      "sha256": "d0b5d5e27cf20fcf7b97a27190fb82e50c5aa0d208f6897cdeb646b45efabf82",
+      "prior_exposure": "historically_evaluated",
+      "source_relative_path": "ablation_sci_20261031/data/audited/pmlb_haberman.npz",
+      "canonical_partition_sha256": "7f2e4390dae851c906fc04d6a71351d581ef1602f0db289a8d5405b360c8711c"
+    },
+    "pmlb_hayes_roth": {
+      "samples": 160,
+      "features": 4,
+      "classes": 3,
+      "class_axis": [
+        0,
+        1,
+        2
+      ],
+      "sha256": "fcbc6cbdd49be1a5cfe69892b435eecad438ec410cf2a93ebfb71dc2783c5da5",
+      "prior_exposure": "historically_evaluated",
+      "source_relative_path": "ablation_sci_20261031/data/audited/pmlb_hayes_roth.npz",
+      "canonical_partition_sha256": "671dd0bc5578b50c963f4eb6a7e7220b73329b52bfba692405e1c8a00db93e34"
+    },
+    "pmlb_heart_disease_cleveland": {
+      "samples": 303,
+      "features": 13,
+      "classes": 2,
+      "class_axis": [
+        0,
+        1
+      ],
+      "sha256": "fccaece117b2a3c6ef0e29706cc7608898a12906814054cca59d55af7efd2f3b",
+      "prior_exposure": "historically_evaluated",
+      "source_relative_path": "ablation_sci_20261031/data/audited/pmlb_heart_disease_cleveland.npz",
+      "canonical_partition_sha256": "4ac67c3a364f844a5f8c7eeaf83f735214393e5108058b0d7be03f3d82900ec9"
+    },
+    "pmlb_hepatitis": {
+      "samples": 155,
+      "features": 19,
+      "classes": 2,
+      "class_axis": [
+        0,
+        1
+      ],
+      "sha256": "27c8e24cef9dcd5a8fdc59e5ba514de76890e36f385f24822a481e071187acfe",
+      "prior_exposure": "historically_evaluated",
+      "source_relative_path": "ablation_sci_20261031/data/audited/pmlb_hepatitis.npz",
+      "canonical_partition_sha256": "ddc1af7ee388a1d3593a21efac87e79481a248abf281990e9e13d5ebb482cf54"
+    },
+    "pmlb_horse_colic_outcome": {
+      "samples": 366,
+      "features": 21,
+      "classes": 3,
+      "class_axis": [
+        0,
+        1,
+        2
+      ],
+      "sha256": "fce7322060b226dc0307ab9a138ec04093933ae5c213c2cf16c6520b124c8cb5",
+      "prior_exposure": "historically_evaluated",
+      "source_relative_path": "ablation_sci_20261031/data/audited/pmlb_horse_colic_outcome.npz",
+      "canonical_partition_sha256": "208d729277c85f2f84eb5c374f647a9378e797c1ae630d0a6de316cc132775bf"
+    },
+    "pmlb_irish": {
+      "samples": 500,
+      "features": 5,
+      "classes": 2,
+      "class_axis": [
+        0,
+        1
+      ],
+      "sha256": "114a325f1feda5993c4e0267060a4f6a7e43efbd24ee0e018b8b5e22db4f32ee",
+      "prior_exposure": "historically_evaluated",
+      "source_relative_path": "ablation_sci_20261031/data/audited/pmlb_irish.npz",
+      "canonical_partition_sha256": "9e32a9671a05cdd9b964328f16ef8014bc7c4964f30ca57a3f0297a410824ad3"
+    },
+    "pmlb_lupus": {
+      "samples": 87,
+      "features": 3,
+      "classes": 2,
+      "class_axis": [
+        0,
+        1
+      ],
+      "sha256": "fb312462832210a0a02018bd7bb16de47bd9e92682ac4fc4b05a5cb50661d49e",
+      "prior_exposure": "historically_evaluated",
+      "source_relative_path": "ablation_sci_20261031/data/audited/pmlb_lupus.npz",
+      "canonical_partition_sha256": "9ee9861f64ee9c153950d095c928a5be2a02bef441bc693c24798e7aa7dc5e1f"
+    },
+    "pmlb_mfeat_morphological": {
+      "samples": 2000,
+      "features": 6,
+      "classes": 10,
+      "class_axis": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "sha256": "ed027ebae6888ea68d84083775d1aeb98b15835de5c701122872c0b83bf365da",
+      "prior_exposure": "historically_evaluated",
+      "source_relative_path": "ablation_sci_20261031/data/audited/pmlb_mfeat_morphological.npz",
+      "canonical_partition_sha256": "36aeea25d699ecaa081a7b99369e05e54c73c18e56e34b231fcfffd951046400"
+    },
+    "pmlb_molecular_biology_promoters": {
+      "samples": 106,
+      "features": 57,
+      "classes": 2,
+      "class_axis": [
+        0,
+        1
+      ],
+      "sha256": "7e5431d8d37f09e78eab56ed99ea89f47a64367f001a4db69e8e237e7d3f0eed",
+      "prior_exposure": "historically_evaluated",
+      "source_relative_path": "ablation_sci_20261031/data/audited/pmlb_molecular_biology_promoters.npz",
+      "canonical_partition_sha256": "c8973f21bd1a9395f42c7dd4984f2bebfec18f43e215243671a6f3ad2a29476a"
+    },
+    "pmlb_new_thyroid": {
+      "samples": 215,
+      "features": 5,
+      "classes": 3,
+      "class_axis": [
+        0,
+        1,
+        2
+      ],
+      "sha256": "3e0ea5ca381c2f3b394fff652d17fdaa5678804d4190bd9fe06fe76ae8b8154a",
+      "prior_exposure": "historically_evaluated",
+      "source_relative_path": "ablation_sci_20261031/data/audited/pmlb_new_thyroid.npz",
+      "canonical_partition_sha256": "1c6b71c36ad3fdf7a740998f93f1156436fb659567453eab5f9ee1c61dafbc4d"
+    },
+    "pmlb_penguins": {
+      "samples": 344,
+      "features": 7,
+      "classes": 3,
+      "class_axis": [
+        0,
+        1,
+        2
+      ],
+      "sha256": "c7f0ed32b4849fe4f94fd78376f5b3d2fdf65b12a37a64845f2a9cb8e47ff253",
+      "prior_exposure": "historically_evaluated",
+      "source_relative_path": "ablation_sci_20261031/data/audited/pmlb_penguins.npz",
+      "canonical_partition_sha256": "86419a94c5487780131b442243a47995f68b232b4ad22eff2024b129a67c027b"
+    },
+    "pmlb_postoperative_patient_data": {
+      "samples": 88,
+      "features": 8,
+      "classes": 2,
+      "class_axis": [
+        0,
+        1
+      ],
+      "sha256": "1b100cf5269b490b5874eb830c7abb216097c513f8a2f5bd8bca38d113a361a1",
+      "prior_exposure": "historically_evaluated",
+      "source_relative_path": "ablation_sci_20261031/data/audited/pmlb_postoperative_patient_data.npz",
+      "canonical_partition_sha256": "6db052f1c377e4a5646b45b46f246cd04e4c24f984d2dd6c002b8ea10e0a963a"
+    },
+    "pmlb_prnn_crabs": {
+      "samples": 200,
+      "features": 7,
+      "classes": 2,
+      "class_axis": [
+        0,
+        1
+      ],
+      "sha256": "ce0dfde1b6aeeefa5cf700c383da84d6abc9a0d72c1e6f702e98b7185ccd6259",
+      "prior_exposure": "historically_evaluated",
+      "source_relative_path": "ablation_sci_20261031/data/audited/pmlb_prnn_crabs.npz",
+      "canonical_partition_sha256": "ee7e77a62accb99c1dfe3bfa3fcce26bd3b46af1892ee85225d5d7e26acb70d0"
+    },
+    "pmlb_profb": {
+      "samples": 672,
+      "features": 9,
+      "classes": 2,
+      "class_axis": [
+        0,
+        1
+      ],
+      "sha256": "bbb83297ed4baf7df07dc952f2a68208fbf62d0a5dda968d539a0da9524a110d",
+      "prior_exposure": "historically_evaluated",
+      "source_relative_path": "ablation_sci_20261031/data/audited/pmlb_profb.npz",
+      "canonical_partition_sha256": "b2a0fbb3fea2b6d306bfd5bf6babffbf72b201276cc485bc0065d3536177e9b8"
+    },
+    "pmlb_saheart": {
+      "samples": 462,
+      "features": 9,
+      "classes": 2,
+      "class_axis": [
+        0,
+        1
+      ],
+      "sha256": "b05b0630ba475a2194b4dbdd66e4326f6a7dcbd486de3067be51a65374d42981",
+      "prior_exposure": "historically_evaluated",
+      "source_relative_path": "ablation_sci_20261031/data/audited/pmlb_saheart.npz",
+      "canonical_partition_sha256": "efa0da62d588d82c6eefbff4f289f0ffad3bc5e78f8e8925d3b3af284c6b2734"
+    },
+    "pmlb_schizo": {
+      "samples": 340,
+      "features": 13,
+      "classes": 3,
+      "class_axis": [
+        0,
+        1,
+        2
+      ],
+      "sha256": "6673b483177bc537ed164c60a2b6cd2f963f913cbfa45d2dab83b2f0b91545e1",
+      "prior_exposure": "historically_evaluated",
+      "source_relative_path": "ablation_sci_20261031/data/audited/pmlb_schizo.npz",
+      "canonical_partition_sha256": "09a9d79185fbcc7905e9e8c84527502ded70d684fed2ccb9f5d796f11c5db84c"
+    },
+    "pmlb_soybean": {
+      "samples": 675,
+      "features": 35,
+      "classes": 18,
+      "class_axis": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "sha256": "051964e830de132b852b2e60c371d6bba843d72e38f3580e53c6342b57796d90",
+      "prior_exposure": "historically_evaluated",
+      "source_relative_path": "ablation_sci_20261031/data/audited/pmlb_soybean.npz",
+      "canonical_partition_sha256": "f9140c91b97efcd553a63829a3158ee93a1034b232765bfb2e128d3be1ad6e69"
+    },
+    "pmlb_spectf": {
+      "samples": 349,
+      "features": 44,
+      "classes": 2,
+      "class_axis": [
+        0,
+        1
+      ],
+      "sha256": "41a755c70f33e2e20c5be5df4bede2dc4243bad47f1b7a7d1d9f1a5785de395a",
+      "prior_exposure": "historically_evaluated",
+      "source_relative_path": "ablation_sci_20261031/data/audited/pmlb_spectf.npz",
+      "canonical_partition_sha256": "a47222aa7bfff38c5eb66966bd8952d8f898a1bebab5e062d67211bef645ba7a"
+    },
+    "pmlb_tae": {
+      "samples": 151,
+      "features": 5,
+      "classes": 3,
+      "class_axis": [
+        0,
+        1,
+        2
+      ],
+      "sha256": "2d7e16899938b265d382cec44e357840b98a0b2763aaad5f01afd7788713976f",
+      "prior_exposure": "historically_evaluated",
+      "source_relative_path": "ablation_sci_20261031/data/audited/pmlb_tae.npz",
+      "canonical_partition_sha256": "17ad4477e3912b64538818c14622fa9d14f6cc407128c082f5d5c58acc74c9db"
+    },
+    "pmlb_tic_tac_toe": {
+      "samples": 958,
+      "features": 9,
+      "classes": 2,
+      "class_axis": [
+        0,
+        1
+      ],
+      "sha256": "0065dc2b63a6193652bbb0b669693162a8bd55f56b07c75760d01cf5b0194464",
+      "prior_exposure": "historically_evaluated",
+      "source_relative_path": "ablation_sci_20261031/data/audited/pmlb_tic_tac_toe.npz",
+      "canonical_partition_sha256": "609d30f7081986c6363d78a5d34660cd864953cf9d577e9d8abccf905af593cf"
+    },
+    "pmlb_tokyo1": {
+      "samples": 959,
+      "features": 44,
+      "classes": 2,
+      "class_axis": [
+        0,
+        1
+      ],
+      "sha256": "78372ea45c78aa6f12de8e1b9b5819cbe158f637aa2c435236787635e5375cef",
+      "prior_exposure": "historically_evaluated",
+      "source_relative_path": "ablation_sci_20261031/data/audited/pmlb_tokyo1.npz",
+      "canonical_partition_sha256": "cc8d2d08ffee25ecf1f3f447eea3a090496c2a2fa61ab057ba6a04f3bc5ffb0e"
+    },
+    "pmlb_vehicle": {
+      "samples": 846,
+      "features": 18,
+      "classes": 4,
+      "class_axis": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "sha256": "a2c82166389c178496ff56d3f6d3a6a7aeb91b54d8a3893c6ac3fe4b363326a6",
+      "prior_exposure": "historically_evaluated",
+      "source_relative_path": "ablation_sci_20261031/data/audited/pmlb_vehicle.npz",
+      "canonical_partition_sha256": "cdbe04ccc2de3592f46cdb6bd5e484b99a510cca88c4e7a09756bc5dc1d7a04d"
+    },
+    "pmlb_vowel": {
+      "samples": 990,
+      "features": 13,
+      "classes": 11,
+      "class_axis": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "sha256": "5e30435d2ef5d460631a2ca323a9b4fd6f42c44d2dc3ff55160bea2ce63fc98f",
+      "prior_exposure": "historically_evaluated",
+      "source_relative_path": "ablation_sci_20261031/data/audited/pmlb_vowel.npz",
+      "canonical_partition_sha256": "e4483be4e416fe204b9f23d0b70c8379dc1eaeea2838a415b49b5c9d7c89299c"
+    },
+    "pmlb_wine_quality_red": {
+      "samples": 1599,
+      "features": 11,
+      "classes": 6,
+      "class_axis": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "sha256": "a01b2e3838d8e2f279b040a1ca63546fc600b4f85ad2215612a271b77475d2f4",
+      "prior_exposure": "historically_evaluated",
+      "source_relative_path": "ablation_sci_20261031/data/audited/pmlb_wine_quality_red.npz",
+      "canonical_partition_sha256": "64cd3306494fbedcfdb4889aab42c8635aaaa4bc8ff1c75cdfbab76747954124"
+    },
+    "pmlb_yeast": {
+      "samples": 1479,
+      "features": 8,
+      "classes": 9,
+      "class_axis": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "sha256": "1ef7bbe7651e255a833c8fe26f59f0dd4d9be6935db8233f4094af5474846ec7",
+      "prior_exposure": "historically_evaluated",
+      "source_relative_path": "ablation_sci_20261031/data/audited/pmlb_yeast.npz",
+      "canonical_partition_sha256": "874429e2c0536b68762097ed63af7617c0b749ef70f1265fa2c65d6a64a14399"
+    },
+    "pmlb_analcatdata_asbestos": {
+      "samples": 83,
+      "features": 3,
+      "classes": 2,
+      "class_axis": [
+        0,
+        1
+      ],
+      "sha256": "8ffeb96e418d2ebc8a1dcaf61965de89e00a8b88e909d703c452fc61652507d0",
+      "prior_exposure": "historically_evaluated",
+      "source_relative_path": "ablation_sci_20261031/data/audited/pmlb_analcatdata_asbestos.npz",
+      "canonical_partition_sha256": "e912cbf15aecd8e60098bdd82ffb62362db354bb204ccf7684ed60891843239d"
+    },
+    "pmlb_spambase": {
+      "samples": 4601,
+      "features": 57,
+      "classes": 2,
+      "class_axis": [
+        0,
+        1
+      ],
+      "sha256": "97b980aa0fd767defee487ad15ea89ac6c40f4a5c2560c3603a5016edc32ef69",
+      "prior_exposure": "historically_evaluated",
+      "source_relative_path": "ablation_sci_20261031/data/audited/pmlb_spambase.npz",
+      "canonical_partition_sha256": "5a2f789507c73d73a202d50b7ca5ea616131174036f9ce8c1e985acdf8ac97f2"
+    },
+    "pmlb_magic": {
+      "samples": 19020,
+      "features": 10,
+      "classes": 2,
+      "class_axis": [
+        0,
+        1
+      ],
+      "sha256": "9f5ea2f27298a0036b6751df3eb3a1beb229ba49c37ac87040813b7d2a30e75e",
+      "prior_exposure": "historically_evaluated",
+      "source_relative_path": "ablation_sci_20261031/data/audited/pmlb_magic.npz",
+      "canonical_partition_sha256": "95f17a63a7a8fc398492458bd43e35b0ec88296978a0f027932b61eb9e6d9d3b"
+    },
+    "pmlb_letter": {
+      "samples": 20000,
+      "features": 16,
+      "classes": 26,
+      "class_axis": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "sha256": "64c9a1c5e277174a79ac693f0b5194bc7fdb584b58a2ed53c77c78da810c0bfa",
+      "prior_exposure": "historically_evaluated",
+      "source_relative_path": "ablation_sci_20261031/data/audited/pmlb_letter.npz",
+      "canonical_partition_sha256": "c485346e8bfce36cae229412114bcc3cc7983d7f86ed6e969812241729d30572"
+    },
+    "pmlb_pendigits": {
+      "samples": 10992,
+      "features": 16,
+      "classes": 10,
+      "class_axis": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "sha256": "5afeaf490906e66d871514e966666fcc36eb508a49bbba5397911d693b05e06f",
+      "prior_exposure": "historically_evaluated",
+      "source_relative_path": "ablation_sci_20261031/data/audited/pmlb_pendigits.npz",
+      "canonical_partition_sha256": "acc6af231f7565f9afe6524a84b03ca8b3b1d1959d8a3c25307a220e63cf4e0c"
+    },
+    "pmlb_satimage": {
+      "samples": 6435,
+      "features": 36,
+      "classes": 6,
+      "class_axis": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "sha256": "46706d994a21cff6d21bfb42fdea91bcaf53979e88c49768d793fb2128a5ad2c",
+      "prior_exposure": "historically_evaluated",
+      "source_relative_path": "ablation_sci_20261031/data/audited/pmlb_satimage.npz",
+      "canonical_partition_sha256": "e42b75c0b35d07b64e47144a214ddcdb3dac773475c7a2676aa1a67cce6b14b5"
+    },
+    "pmlb_segmentation": {
+      "samples": 2310,
+      "features": 19,
+      "classes": 7,
+      "class_axis": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "sha256": "71926d0d4ede51db43baa76ffcf41fa5deab75f43e17ccdd5265e767b7328433",
+      "prior_exposure": "historically_evaluated",
+      "source_relative_path": "ablation_sci_20261031/data/audited/pmlb_segmentation.npz",
+      "canonical_partition_sha256": "7cbac16a573ff05d2f657b4f2db90eaf42bb458d527d5542d06483f3beefc9b6"
+    },
+    "pmlb_mushroom": {
+      "samples": 8124,
+      "features": 22,
+      "classes": 2,
+      "class_axis": [
+        0,
+        1
+      ],
+      "sha256": "78fb60ffdf4c19b0cc9e7a139c0bb09201c01534b99a5c6cd10ffcecc42fa9a1",
+      "prior_exposure": "historically_evaluated",
+      "source_relative_path": "ablation_sci_20261031/data/audited/pmlb_mushroom.npz",
+      "canonical_partition_sha256": "e25f3992c9ca085d8eee6fd625aee7cb02894081e5c457e9cc808dd5df1f67d0"
+    },
+    "pmlb_chess": {
+      "samples": 3196,
+      "features": 36,
+      "classes": 2,
+      "class_axis": [
+        0,
+        1
+      ],
+      "sha256": "572dac0c6e4ef37cb57c060758c73e9fe2d29120c05aef05ec5a5b4a12384d55",
+      "prior_exposure": "historically_evaluated",
+      "source_relative_path": "ablation_sci_20261031/data/audited/pmlb_chess.npz",
+      "canonical_partition_sha256": "cc2af61c81719fda505f781e4763c71d99c1b861214c70aa7f87ae99100b79df"
+    },
+    "pmlb_churn": {
+      "samples": 5000,
+      "features": 20,
+      "classes": 2,
+      "class_axis": [
+        0,
+        1
+      ],
+      "sha256": "e215e879f88cbd0a754910cc176c3a378682c6e3903f54df6a8bf7445aaaaf3e",
+      "prior_exposure": "historically_evaluated",
+      "source_relative_path": "ablation_sci_20261031/data/audited/pmlb_churn.npz",
+      "canonical_partition_sha256": "d0592281d17740d68690e76c225b986d829b87ec22a077e7c44640932455b242"
+    },
+    "pmlb_ann_thyroid": {
+      "samples": 7200,
+      "features": 21,
+      "classes": 3,
+      "class_axis": [
+        0,
+        1,
+        2
+      ],
+      "sha256": "0655c04d3e86b0ee1cfface554bfacd5312a1fd25c6d4e25643902d4452d8b9d",
+      "prior_exposure": "historically_evaluated",
+      "source_relative_path": "ablation_sci_20261031/data/audited/pmlb_ann_thyroid.npz",
+      "canonical_partition_sha256": "6617b2781a16470352ba97583390fd3779b4a20ec22c61763ecd0aedf798adf5"
+    },
+    "pmlb_banana": {
+      "samples": 5300,
+      "features": 2,
+      "classes": 2,
+      "class_axis": [
+        0,
+        1
+      ],
+      "sha256": "662a423c79b27b5d14168a92c52a50295ee0773129072da2a77c04054e66c6cc",
+      "prior_exposure": "historically_evaluated",
+      "source_relative_path": "ablation_sci_20261031/data/audited/pmlb_banana.npz",
+      "canonical_partition_sha256": "f9f9fa278e31bc4077f147e2dfcd467477d74b9aa89f5051bdc1bbfb675193c8"
+    },
+    "pmlb_phoneme": {
+      "samples": 5404,
+      "features": 5,
+      "classes": 2,
+      "class_axis": [
+        0,
+        1
+      ],
+      "sha256": "04c52db5a6af190c8638ad49d5613489a5e96eda8a76d2ae5618666866f8a5a0",
+      "prior_exposure": "historically_evaluated",
+      "source_relative_path": "ablation_sci_20261031/data/audited/pmlb_phoneme.npz",
+      "canonical_partition_sha256": "d197411164a99e284612b203ed9aa68c3cf5accde8d969a8ab4ce4a94f566cda"
+    },
+    "pmlb_page_blocks": {
+      "samples": 5473,
+      "features": 10,
+      "classes": 5,
+      "class_axis": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "sha256": "7636058cbcf5c056bb5f6b58cffe9cc1fcc9d4da16ca76d181d1602a5fd462a4",
+      "prior_exposure": "historically_evaluated",
+      "source_relative_path": "ablation_sci_20261031/data/audited/pmlb_page_blocks.npz",
+      "canonical_partition_sha256": "5c9443b9cd88b8aec498cb8dc08192bfd57f8906144fe0ba9181205b5110cbb9"
+    },
+    "pmlb_splice": {
+      "samples": 3188,
+      "features": 60,
+      "classes": 3,
+      "class_axis": [
+        0,
+        1,
+        2
+      ],
+      "sha256": "31178ac5931f7d66035809a3a37ce775f5c146d8fa28f9022f0e948072063101",
+      "prior_exposure": "historically_evaluated",
+      "source_relative_path": "ablation_sci_20261031/data/audited/pmlb_splice.npz",
+      "canonical_partition_sha256": "0342f7f5488ad01f2edc64367128c479dab6e0e30cc820bd952a26e38fc31458"
+    },
+    "pmlb_texture": {
+      "samples": 5500,
+      "features": 40,
+      "classes": 11,
+      "class_axis": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "sha256": "35da0f847d70df109f34d27587d852d770c05b7ee3a48aae73d19b3e20ff37a9",
+      "prior_exposure": "historically_evaluated",
+      "source_relative_path": "ablation_sci_20261031/data/audited/pmlb_texture.npz",
+      "canonical_partition_sha256": "40adccb6898ccb063c4fc90ef8ae42eefba9c4ef291b32996b64e7d8c05359fd"
+    },
+    "pmlb_coil2000": {
+      "samples": 9822,
+      "features": 85,
+      "classes": 2,
+      "class_axis": [
+        0,
+        1
+      ],
+      "sha256": "e30deed27e8d111e307eb0ccb5cd8415d2a8f61273f41aee0c4f33c1d19728c8",
+      "prior_exposure": "historically_evaluated",
+      "source_relative_path": "ablation_sci_20261031/data/audited/pmlb_coil2000.npz",
+      "canonical_partition_sha256": "69334ca4c96f74a66ef065329e2ecb64077dac18c5aa36f90562e0e3cc166d56"
+    },
+    "pmlb_titanic": {
+      "samples": 2207,
+      "features": 8,
+      "classes": 2,
+      "class_axis": [
+        0,
+        1
+      ],
+      "sha256": "526cfece6b1925ca9de23ebb13be756cf1257d6ba5bbe2f04b57cdb2a6f63fe8",
+      "prior_exposure": "historically_evaluated",
+      "source_relative_path": "ablation_sci_20261031/data/audited/pmlb_titanic.npz",
+      "canonical_partition_sha256": "ac80fc3233a86cb6e13acbe6d47354cfe3d6e3a4cbd754629b7a3a52914283e8"
+    },
+    "pmlb_waveform_21": {
+      "samples": 5000,
+      "features": 21,
+      "classes": 3,
+      "class_axis": [
+        0,
+        1,
+        2
+      ],
+      "sha256": "6a2d3dd7b1e7b176dac850f1d7c58bf72260c6a7860fa4610f11f45b7e71595d",
+      "prior_exposure": "historically_evaluated",
+      "source_relative_path": "ablation_sci_20261031/data/audited/pmlb_waveform_21.npz",
+      "canonical_partition_sha256": "1c523f7ef70e5cd64436ed090ed8dcb3da044eda5ea300c3d7580fb3f96bed8d"
+    },
+    "pmlb_ring": {
+      "samples": 7400,
+      "features": 20,
+      "classes": 2,
+      "class_axis": [
+        0,
+        1
+      ],
+      "sha256": "901b4eaceb04ff48ec963c893130dad9b21f0d2bcc999becf95b6b19e4733611",
+      "prior_exposure": "historically_evaluated",
+      "source_relative_path": "ablation_sci_20261031/data/audited/pmlb_ring.npz",
+      "canonical_partition_sha256": "2ae49c63b476751a65596870a64487239d39185d7fd6adc6667a11c56a1ebd29"
+    },
+    "pmlb_twonorm": {
+      "samples": 7400,
+      "features": 20,
+      "classes": 2,
+      "class_axis": [
+        0,
+        1
+      ],
+      "sha256": "f78f285bd4086a773244f28a5e0340524d7ddce61daca428b67105678471a286",
+      "prior_exposure": "historically_evaluated",
+      "source_relative_path": "ablation_sci_20261031/data/audited/pmlb_twonorm.npz",
+      "canonical_partition_sha256": "8fa3202334853cfbae0121d564d8f6265b62764a8cda6c554bfaaf7779ad47dd"
+    },
+    "pmlb_movement_libras": {
+      "samples": 360,
+      "features": 90,
+      "classes": 15,
+      "class_axis": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "sha256": "ba0a121de455b001610baeac5184e1d59bfbdf6d7ba300c4ad6491c12fa85461",
+      "prior_exposure": "historically_evaluated",
+      "source_relative_path": "ablation_sci_20261031/data/audited/pmlb_movement_libras.npz",
+      "canonical_partition_sha256": "aebbf53818969a158851274f3ef3ecb466ab32d68ff9ac7852b3c232e31e6448"
+    },
+    "pmlb_heart_disease_hungarian": {
+      "samples": 294,
+      "features": 13,
+      "classes": 2,
+      "class_axis": [
+        0,
+        1
+      ],
+      "sha256": "bcf3c4dbaae92d88493575097d628530fa1dc9035518c7ee09875c0be38d9a3c",
+      "prior_exposure": "historically_evaluated",
+      "source_relative_path": "ablation_sci_20261031/data/audited/pmlb_heart_disease_hungarian.npz",
+      "canonical_partition_sha256": "0f2dd22a12000aa3ec9b4b49206025bf02ded2ba2a44eeb69ad901e384a31cc2"
+    },
+    "pmlb_heart_disease_va_long_beach": {
+      "samples": 200,
+      "features": 13,
+      "classes": 2,
+      "class_axis": [
+        0,
+        1
+      ],
+      "sha256": "f484e88e0baf17767ba3cc3abf67061d31faf084dcbad11b5e3e4ede7553a976",
+      "prior_exposure": "historically_evaluated",
+      "source_relative_path": "ablation_sci_20261031/data/audited/pmlb_heart_disease_va_long_beach.npz",
+      "canonical_partition_sha256": "dd29383b9a1cffd61c904342e75cebbe3c2070b8cf7e9c36adc10108274fa724"
+    },
+    "pmlb_heart_disease_zurich": {
+      "samples": 123,
+      "features": 12,
+      "classes": 2,
+      "class_axis": [
+        0,
+        1
+      ],
+      "sha256": "98a1df29f4dc64b5fb8da35004d050b094ce20bc3dd1087dfcc550836a894545",
+      "prior_exposure": "historically_evaluated",
+      "source_relative_path": "ablation_sci_20261031/data/audited/pmlb_heart_disease_zurich.npz",
+      "canonical_partition_sha256": "d8de9e796a3379e367fe96a15085dd9c1b6023ee936dfe6211606ce11f526d54"
+    },
+    "pmlb_cars": {
+      "samples": 392,
+      "features": 8,
+      "classes": 3,
+      "class_axis": [
+        0,
+        1,
+        2
+      ],
+      "sha256": "941c89f494c6d2bfa8522b6a74ced34a87a54a7e3d8a03d41488db6e4572edad",
+      "prior_exposure": "historically_evaluated",
+      "source_relative_path": "ablation_sci_20261031/data/audited/pmlb_cars.npz",
+      "canonical_partition_sha256": "cf985c909c72c11e8370fbb1418cf6baf14df68e0f23642edc29140553171069"
+    },
+    "pmlb_clean1": {
+      "samples": 476,
+      "features": 166,
+      "classes": 2,
+      "class_axis": [
+        0,
+        1
+      ],
+      "sha256": "6c723b56f5b00e225cfd0d8fdbdc6cefd20bd2db638f031e85aa6dc9f9760607",
+      "prior_exposure": "historically_evaluated",
+      "source_relative_path": "ablation_sci_20261031/data/audited/pmlb_clean1.npz",
+      "canonical_partition_sha256": "bed8ecc3464fb909a09b6e488d25dcdad15b30f5cc520592a2470ebf73381009"
+    },
+    "pmlb_calendarDOW": {
+      "samples": 399,
+      "features": 32,
+      "classes": 5,
+      "class_axis": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "sha256": "2190fa15fc5334f9e0517391610513958ddf1a7581f325594a35757ca5e8434f",
+      "prior_exposure": "historically_evaluated",
+      "source_relative_path": "ablation_sci_20261031/data/audited/pmlb_calendarDOW.npz",
+      "canonical_partition_sha256": "19c84c2748bc0e531bb65dcf58188476674281283117bfc51407ac5da80e8c15"
+    },
+    "pmlb_labor": {
+      "samples": 57,
+      "features": 16,
+      "classes": 2,
+      "class_axis": [
+        0,
+        1
+      ],
+      "sha256": "6275878c656dc04ee8876a0b19b87447af8d0bee9bac96e11e5d138c122bd828",
+      "prior_exposure": "historically_evaluated",
+      "source_relative_path": "ablation_sci_20261031/data/audited/pmlb_labor.npz",
+      "canonical_partition_sha256": "8424321f8737a1c4559e776afc91d0d9ac8d3881ee508bc8a2540c8a25105f60"
+    },
+    "pmlb_monk1": {
+      "samples": 556,
+      "features": 6,
+      "classes": 2,
+      "class_axis": [
+        0,
+        1
+      ],
+      "sha256": "b054425ddc00a09231d6494f25884049f5e31c11435bd4b88ac03fbf01f3ba53",
+      "prior_exposure": "historically_evaluated",
+      "source_relative_path": "ablation_sci_20261031/data/audited/pmlb_monk1.npz",
+      "canonical_partition_sha256": "fc778d3058271b9ef713d86bd45712f0d3831881487491db5e9e7c0e19f393fd"
+    },
+    "pmlb_monk2": {
+      "samples": 601,
+      "features": 6,
+      "classes": 2,
+      "class_axis": [
+        0,
+        1
+      ],
+      "sha256": "d3fe538b47ad76da2f35a9c19c7862a12535248cf63c5b0d6b83d3e546e4d4a7",
+      "prior_exposure": "historically_evaluated",
+      "source_relative_path": "ablation_sci_20261031/data/audited/pmlb_monk2.npz",
+      "canonical_partition_sha256": "71e9496ff1c3a51deee225b5bb2bdb46c9a2988f98f91cc475b1c5c95bf0d68e"
+    },
+    "pmlb_monk3": {
+      "samples": 554,
+      "features": 6,
+      "classes": 2,
+      "class_axis": [
+        0,
+        1
+      ],
+      "sha256": "64c8b22678a008f56dec3c2a8506afd0db48c195d4802ffcae78c0ade57b043e",
+      "prior_exposure": "historically_evaluated",
+      "source_relative_path": "ablation_sci_20261031/data/audited/pmlb_monk3.npz",
+      "canonical_partition_sha256": "2bbc7349721a862317388636f2881417c3716124e4b02c80fca0319620fbd5fb"
+    },
+    "pmlb_led7": {
+      "samples": 3200,
+      "features": 7,
+      "classes": 10,
+      "class_axis": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "sha256": "0e3845103bd7e1edd2ad342a924155e4935e1cff7c117934100723c87b2e63a2",
+      "prior_exposure": "historically_evaluated",
+      "source_relative_path": "ablation_sci_20261031/data/audited/pmlb_led7.npz",
+      "canonical_partition_sha256": "55632e07ad9adb7bf8a8e81675884b8cab76bcf81190d2fb03aa5fe2f55e5c65"
+    },
+    "pmlb_Hill_Valley_with_noise": {
+      "samples": 1212,
+      "features": 100,
+      "classes": 2,
+      "class_axis": [
+        0,
+        1
+      ],
+      "sha256": "11a6ea39e953d0241236b0c3222a79b5c3fbcef62f1abe365f58b8f614523ffe",
+      "prior_exposure": "historically_evaluated",
+      "source_relative_path": "ablation_sci_20261031/data/audited/pmlb_Hill_Valley_with_noise.npz",
+      "canonical_partition_sha256": "b58b170f6ac2253cacc7319af2f0e1211d12833b1984cb486e66ec49559ad15d"
+    },
+    "pmlb_analcatdata_aids": {
+      "samples": 50,
+      "features": 4,
+      "classes": 2,
+      "class_axis": [
+        0,
+        1
+      ],
+      "sha256": "477aa4828fd0ab74da1202da018059fad9552dec6a210bab1686ebcb50c2afdc",
+      "prior_exposure": "historically_evaluated",
+      "source_relative_path": "ablation_sci_20261031/data/audited/pmlb_analcatdata_aids.npz",
+      "canonical_partition_sha256": "edf94803080d4e8c35cb5ca879fd982a5110000f36b44c8bddc7e3e766769bd4"
+    },
+    "pmlb_analcatdata_authorship": {
+      "samples": 841,
+      "features": 70,
+      "classes": 4,
+      "class_axis": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "sha256": "573c2759e1a34d833e873fb09af458aca1f25550ca1623c07ef52e3fba1242d9",
+      "prior_exposure": "historically_evaluated",
+      "source_relative_path": "ablation_sci_20261031/data/audited/pmlb_analcatdata_authorship.npz",
+      "canonical_partition_sha256": "f0b3d27ad10fce5466cfa7213fc1ede4e53666517900a2705e5cce1532fbeb0b"
+    },
+    "pmlb_analcatdata_bankruptcy": {
+      "samples": 50,
+      "features": 6,
+      "classes": 2,
+      "class_axis": [
+        0,
+        1
+      ],
+      "sha256": "08d74db3f79a4e057d76dcf8f48f6ea1c2442254eadaccead443d4053eee2273",
+      "prior_exposure": "historically_evaluated",
+      "source_relative_path": "ablation_sci_20261031/data/audited/pmlb_analcatdata_bankruptcy.npz",
+      "canonical_partition_sha256": "d1a4827de9e9c60fc4a642d9d38490226449dfd7c855ed9f9a97610f975dd9f5"
+    },
+    "pmlb_analcatdata_boxing1": {
+      "samples": 120,
+      "features": 3,
+      "classes": 2,
+      "class_axis": [
+        0,
+        1
+      ],
+      "sha256": "933f4e7a847fed61ce322756022f641e935257719dc26ff1b676b12ea68169d4",
+      "prior_exposure": "historically_evaluated",
+      "source_relative_path": "ablation_sci_20261031/data/audited/pmlb_analcatdata_boxing1.npz",
+      "canonical_partition_sha256": "a27712d4636ba15e4713041e62a7947a0465102602da70e061e138f0c29256b2"
+    },
+    "pmlb_analcatdata_creditscore": {
+      "samples": 100,
+      "features": 6,
+      "classes": 2,
+      "class_axis": [
+        0,
+        1
+      ],
+      "sha256": "dcb8e9db413921b49cb3d3ea659d53d056596bb18e8bd501c9f4c15570591ef4",
+      "prior_exposure": "historically_evaluated",
+      "source_relative_path": "ablation_sci_20261031/data/audited/pmlb_analcatdata_creditscore.npz",
+      "canonical_partition_sha256": "36db5fc4b22b873f0780bcb91e6ddd9d457f8f06be4a9ae3ba7bbce6a9089173"
+    },
+    "pmlb_analcatdata_cyyoung8092": {
+      "samples": 97,
+      "features": 10,
+      "classes": 2,
+      "class_axis": [
+        0,
+        1
+      ],
+      "sha256": "8ea0368324b2b34a45ca4aeaa08e4a654a1d21fe96763849e9131baf3d543e33",
+      "prior_exposure": "historically_evaluated",
+      "source_relative_path": "ablation_sci_20261031/data/audited/pmlb_analcatdata_cyyoung8092.npz",
+      "canonical_partition_sha256": "031a39a67f604518b79f00ceb9babb57528b8e279419fe6f94687f9dcec23dda"
+    },
+    "pmlb_analcatdata_dmft": {
+      "samples": 797,
+      "features": 4,
+      "classes": 6,
+      "class_axis": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "sha256": "a7767c16c97fe01727908ac0755ff976765fbdd8b3f7ada5f24f509fd6b2f94d",
+      "prior_exposure": "historically_evaluated",
+      "source_relative_path": "ablation_sci_20261031/data/audited/pmlb_analcatdata_dmft.npz",
+      "canonical_partition_sha256": "db47a98e85b4be89883ac5771541a90e4e154bdafa07d811e50d622b70bcca8e"
+    },
+    "pmlb_analcatdata_fraud": {
+      "samples": 42,
+      "features": 11,
+      "classes": 2,
+      "class_axis": [
+        0,
+        1
+      ],
+      "sha256": "2d7eeb96f1d3cc26f7c1f40e8b4228dc7da36934692456fe97b363c381785157",
+      "prior_exposure": "historically_evaluated",
+      "source_relative_path": "ablation_sci_20261031/data/audited/pmlb_analcatdata_fraud.npz",
+      "canonical_partition_sha256": "65328e5ece30c1327cebc8ba251115b6333bb60c8fc47b3e6fdcf8cf5941f6a0"
+    },
+    "pmlb_analcatdata_germangss": {
+      "samples": 400,
+      "features": 5,
+      "classes": 4,
+      "class_axis": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "sha256": "d8094bb6e4be168bbfda02a949f0a4997671c6345046d681554ce37aaeb3e026",
+      "prior_exposure": "historically_evaluated",
+      "source_relative_path": "ablation_sci_20261031/data/audited/pmlb_analcatdata_germangss.npz",
+      "canonical_partition_sha256": "5e793feaff65c3b6fc0ea28a87527c264e9cec444b240612488b1179f86b0f22"
+    },
+    "pmlb_analcatdata_happiness": {
+      "samples": 60,
+      "features": 3,
+      "classes": 3,
+      "class_axis": [
+        0,
+        1,
+        2
+      ],
+      "sha256": "7a4aebdc1f8c85e1bd116670742db0306f33e5082800b29ff53d13e370e00d3d",
+      "prior_exposure": "historically_evaluated",
+      "source_relative_path": "ablation_sci_20261031/data/audited/pmlb_analcatdata_happiness.npz",
+      "canonical_partition_sha256": "aff197d615a28b72aa4574a4644fb8ee2d09672ea7ad5637f4710c6c92e0ba7e"
+    },
+    "pmlb_analcatdata_japansolvent": {
+      "samples": 52,
+      "features": 9,
+      "classes": 2,
+      "class_axis": [
+        0,
+        1
+      ],
+      "sha256": "a83794b0165501fc5a60c77fdfb5d8179ee97c9ca6e5aa3a1ada9171a1719548",
+      "prior_exposure": "historically_evaluated",
+      "source_relative_path": "ablation_sci_20261031/data/audited/pmlb_analcatdata_japansolvent.npz",
+      "canonical_partition_sha256": "1b1605678680f0628b7fef1340db38454f0e36ed6fb0943550cf18c50affd4e2"
+    },
+    "pmlb_analcatdata_lawsuit": {
+      "samples": 264,
+      "features": 4,
+      "classes": 2,
+      "class_axis": [
+        0,
+        1
+      ],
+      "sha256": "ab000bc85a22ac3a7498cf9b46e416437acb159ac67b1ff30ca1d1681d8e53e3",
+      "prior_exposure": "historically_evaluated",
+      "source_relative_path": "ablation_sci_20261031/data/audited/pmlb_analcatdata_lawsuit.npz",
+      "canonical_partition_sha256": "970152a0bdb62c0ae50697216bd7a48dff18e2f9d41a260010cf0b7e29367b31"
+    },
+    "pmlb_confidence": {
+      "samples": 72,
+      "features": 3,
+      "classes": 6,
+      "class_axis": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "sha256": "ea916f8f340ae4d7fb0218241fb59196965534d91bbec4b2a107775c2762c441",
+      "prior_exposure": "historically_evaluated",
+      "source_relative_path": "ablation_sci_20261031/data/audited/pmlb_confidence.npz",
+      "canonical_partition_sha256": "298914ac1c2630c34fd9d164cc711d319b73598636e911a0d51eeae7a0c782b9"
+    },
+    "pmlb_corral": {
+      "samples": 160,
+      "features": 6,
+      "classes": 2,
+      "class_axis": [
+        0,
+        1
+      ],
+      "sha256": "b7f5c77760080d36d734d66e2a84d639be42f5c42699c200885975bba85999b4",
+      "prior_exposure": "historically_evaluated",
+      "source_relative_path": "ablation_sci_20261031/data/audited/pmlb_corral.npz",
+      "canonical_partition_sha256": "87f87c3d345c99b4690ae0d1735c61eaad1d5589d8bd3f44136f76b599bb3854"
+    },
+    "pmlb_mofn_3_7_10": {
+      "samples": 1324,
+      "features": 10,
+      "classes": 2,
+      "class_axis": [
+        0,
+        1
+      ],
+      "sha256": "6ee92daadbae5c4b55d6d87fd819a8dfea3243aef49ce35c37965773bad437f6",
+      "prior_exposure": "historically_evaluated",
+      "source_relative_path": "ablation_sci_20261031/data/audited/pmlb_mofn_3_7_10.npz",
+      "canonical_partition_sha256": "406923af6aa3cadfa3da771e69d9e82956e8a04c571875d927178af427d8d3da"
+    },
+    "pmlb_mux6": {
+      "samples": 128,
+      "features": 6,
+      "classes": 2,
+      "class_axis": [
+        0,
+        1
+      ],
+      "sha256": "a3ec213b0621655ff32eab0f83abf9889650794d6838ea69cd30798acc0090c8",
+      "prior_exposure": "historically_evaluated",
+      "source_relative_path": "ablation_sci_20261031/data/audited/pmlb_mux6.npz",
+      "canonical_partition_sha256": "5f5db2ea72674e4b4ff0d277a674b72201609f2bfe2421cc4e0cc6d70a5cd021"
+    },
+    "pmlb_nursery": {
+      "samples": 12958,
+      "features": 8,
+      "classes": 4,
+      "class_axis": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "sha256": "ad4c3b8173f75ecb78120ef2f6800703ae9fd326fcd246d5b9d571fadcc41a7c",
+      "prior_exposure": "historically_evaluated",
+      "source_relative_path": "ablation_sci_20261031/data/audited/pmlb_nursery.npz",
+      "canonical_partition_sha256": "4d02e58a3acd30714c2f8383cf962032bd4163a10d7419336f7597535c44495c"
+    }
+  },
+  "model_seed_bases": [
+    912601,
+    922601,
+    932601,
+    942601,
+    952601
+  ],
+  "package_manifest_sha256": "b8177036a7409c1afe4bcae0c20e8329cbaa309d808707f84f1f48bb2454524b",
+  "cache_mb": 64,
+  "runtime_code_sha256": {
+    "backend/elc_cli.cpp": "6f3306a3e17bd5455ac31b9200b76f5f9ab869bcda98b8f94d08efc633d1d23d",
+    "backend/elc_cli_legacy.cpp": "44dc1ac10ee2c980506c691ee9336fd34a9ed9c68c078d0500fbcda669539e7a",
+    "backend/install_r.R": "f5803cc79d9c3ea12067daa21c7e4797c7b736b13f1772b7aa09f671e72b3460",
+    "backend/odt_worker.R": "ad1d8d6f71b74eb8b3feafa006d7b717861ff06d157f892d6bda43eb3239d443",
+    "backend/odt_worker_legacy.R": "c4587569a5e0478914545be042b51b4e77496fe1aae53956a014d1941e4fd276",
+    "backend_runtime.py": "36e9792a8764cf9677015569715055c8da767386db9e02eb5478f1db6713ce6f",
+    "backfill_legacy_oof.py": "22abca94efc5e0c11660d42de16cfb5582fd0360ebe02467caa9c535f0ae09c5",
+    "backfill_metrics.py": "8b4a682cf383564902da4e3eb02ed39fcef74344017fd453d0ed89a34bb48135",
+    "baselines.py": "31b2d768ebc01a9a67fb5b6db0b9fd3f08e55ac93c7dc02dbd59b01f528cef7f",
+    "check_backends.py": "ae062725bcbc053916af594feb0b2e2d2b194e2c72835ffb1baa5ec14f2f504c",
+    "cohorts.py": "6307edbed36d31ad53a480f262b8cd09bc8daab438316ac0fd064b63bc3c0d50",
+    "diagnose_run.py": "53b24c84ae54f9ede241640438f84062dbeae1f24f38f0dadebdefe247d19194",
+    "external_models.py": "07cbffe8c2621f9325271f3da167276cb49c8170aa14ac0ee418886709767976",
+    "metrics.py": "d8662894d9eee655017d17054e4543cbfa789593c11d93cb769ee981367f1e15",
+    "reporting.py": "d5a376487ca3cc8b1274ed187c2db403feacaa2b8c9cab0b5f7bbc1fb94d75ca",
+    "run.py": "291c0ad1761a86da95c5838ea849c08ff11e8bffce571d16f81b68672b098df1",
+    "selfcheck.py": "64064a928e28454a6db3085be342e8f92b471996d82b35f01f5bb2314006029b",
+    "setup_backends.py": "4d2eefe1e8d23f8a5ee8233c79c69ce2fde8b607010de0cc5630cfe1dd5c2309",
+    "test_metrics.py": "446e9cd996c1fdf90ce11a5c8bd8da72eb2e905509528de5fd0aef3cd5b25f42",
+    "test_workflow.py": "1df932292c8695d4a6e28c06d9d6486fe1044b06e6923c680c5917e0bfee6c2b",
+    "upgrade_existing.py": "e99883e1ed8b244a1f0a49a5e5561dfb983557d052cc005303cc3376728d1a73",
+    "variants.py": "2eac8c0c7f49461abb1004d5e6dc2faff2aa69db3155aefe7883370bcc7f512f",
+    "vendor/cart_elc/examples/cart-elc-experiments/brightAll.py": "0ebf16457590136f06dfef1d8b966775d0dc40968936c5573d8577bd2af72d2d",
+    "vendor/cart_elc/examples/cart-elc-experiments/cancerAll.py": "d29970a1a1e2472d06c26790fa374c082a6283eb5ec05d0e7915254ac457ff38",
+    "vendor/cart_elc/examples/cart-elc-experiments/diabetesAll.py": "2aa2f4e3ab6580ad6043fef45b470b5974c70cd96fac565a404526ebe4fdf18a",
+    "vendor/cart_elc/examples/cart-elc-experiments/dimAll.py": "2da0bc932d0ce2a58e590d11163cc1656588b5989ac91cdf6bb1169369b80697",
+    "vendor/cart_elc/examples/cart-elc-experiments/housingAll.py": "c24082b36f6e7704f922be485acd71c688da4e383d4db1b3cf8e57e2f3a0aaa9",
+    "vendor/cart_elc/examples/cart-elc-experiments/irisAll.py": "35fdb8fd4840c1d121bff147f6ce3cb2095d57126eb47930de9052187836a8aa",
+    "vendor/cart_elc/hhcart/hhcarta/hhcart-bright.py": "66fa7af5d1e8b02f0b416fdad36f5a0cc641344b3bf46147d739b66fed662fb5",
+    "vendor/cart_elc/hhcart/hhcarta/hhcart-cancer.py": "60a6f87b01f953f76fc0bb9e67624978bb9fa20e75c8aa4c0977220e6a4973b2",
+    "vendor/cart_elc/hhcart/hhcarta/hhcart-diabetes.py": "b079790a7b3f83d6fbae7b9140f30b203c280396113ed81029d2d531ad6de99b",
+    "vendor/cart_elc/hhcart/hhcarta/hhcart-dim.py": "25c1b5256def01c2c8e48b27490342d3474c7abcef1a3d56069bd751b3c910a7",
+    "vendor/cart_elc/hhcart/hhcarta/hhcart-housing.py": "82f6088bf154ea15060b32da9ca5887740b2e4eb0c4ef35c9a10a94a66059602",
+    "vendor/cart_elc/hhcart/hhcarta/hhcart-iris.py": "bb4c9f6c71d155347e56d910c6118fa313398d25d95b70de8281f1ba32e8f387",
+    "vendor/cart_elc/hhcart/hhcartd/hhcart-bright.py": "baf08a868e8c7a780d90c2b7920b0be346706a8ef2f555b7170779134373e6b3",
+    "vendor/cart_elc/hhcart/hhcartd/hhcart-cancer.py": "60a6f87b01f953f76fc0bb9e67624978bb9fa20e75c8aa4c0977220e6a4973b2",
+    "vendor/cart_elc/hhcart/hhcartd/hhcart-diabetes.py": "b079790a7b3f83d6fbae7b9140f30b203c280396113ed81029d2d531ad6de99b",
+    "vendor/cart_elc/hhcart/hhcartd/hhcart-dim.py": "f4f13064463bc54ad09e411fcc57e0c4cf2e547be4de5f7c52405f21bf51fa79",
+    "vendor/cart_elc/hhcart/hhcartd/hhcart-housing.py": "8e4803e9eef0d9e06db64fc2e107c47e608faac3371de1bd43b79feca453df0f",
+    "vendor/cart_elc/hhcart/hhcartd/hhcart-iris.py": "b70e266afd0affccae0cad912988287286ffb547bc412e05d0e43738eaf4fb05",
+    "vendor/cart_elc/include/ELCClassifier.h": "febca310593b1b8efde212edfa94bfca5c2c0cdc2746d2fdfd0a39a747aebc5a",
+    "vendor/cart_elc/include/TreeNode.h": "ec5def8393a0947c06fdab7fa4b843bbfb8e7dc0f2508b7792f69be32a7f29af",
+    "vendor/cart_elc/presentations/uws/python-scripts/combinationGraphDataGen.py": "2c57704ea2320e48b0000e28d7af3896bb06e58c68a76a7ef8559def8143187d",
+    "vendor/cart_elc/presentations/uws/python-scripts/correlatedDataGraph.py": "f16b85af3dd3dcab95bc641258289c51760870d6b12879ae5f66a918d0cd72ea",
+    "vendor/cart_elc/presentations/uws/python-scripts/dia3.py": "1b78e19c682c14e5c0b5db32619de465c7fbeb665423b96f91acad26e35a50ce",
+    "vendor/cart_elc/presentations/uws/python-scripts/dia4.py": "a593d647bc6b4071e464b8fe8ae32f6c0e8df1aed9371f240cd4feb0620ef6cf",
+    "vendor/cart_elc/presentations/uws/python-scripts/diabetes.py": "73cee52991fa0f11aeb38bf1cc83c5f609d3f612763bd18d5d7ea149ec1b9440",
+    "vendor/cart_elc/presentations/uws/python-scripts/genBetter.py": "e23b89d7c6d9886236e69bacd91879c5e1b4d1900338b4917f36d62fb0e6f698",
+    "vendor/cart_elc/presentations/uws/python-scripts/generate2D.py": "83a9b97e2229e4f7288e36e1654483fec66833a2567960b573295b6af56a2ada",
+    "vendor/cart_elc/presentations/uws/python-scripts/generateDiabetes.py": "1f70dc59b62d3cd81c25f1cb6f1c50aa23ddd3c04b7eb6a8a87715fd0818f595",
+    "vendor/cart_elc/presentations/uws/python-scripts/genNew.py": "090961488271f036f3e905010e0589714ced854cdef6387a54bebe3faebc0356",
+    "vendor/cart_elc/presentations/uws/python-scripts/main.py": "50d91c8e02b4e4bce73daf5f134588c6ae7021cb0f799ebcca83bb8f66cde5a3",
+    "vendor/cart_elc/src/ELCClassifier.cpp": "177d97d4d6b78b8dd1196e0a1a363ff6e13ee0c3babc45f97dd022de6218a3bd",
+    "vendor/cart_elc/src/module.cpp": "496a6a01fc1d1468d02f2c15f5c1a327bb3a032eb2002a35c572eb9946f644f4",
+    "vendor/cart_elc/src/setup.py": "195b035d05b3a7a1f760b9f873c4453923274a33b1d70329ee42d09f257f1dcc",
+    "vendor/cart_elc/src/TreeNode.cpp": "0963940b5a9d3fc5006dfcdc43d40a5078d967507b1c7fa5501ad956bf34dec3",
+    "vendor/cart_elc/tests/testing.cpp": "4edfd8c26cb909a0278ac91e7ec9766f1cd86527dfedd5385a868ad203a88a01",
+    "vendor/opns_native_ensemble/__init__.py": "904e6461491d0a5abbdb2401b25ef50fed4109e46c69d45fa7d44043201e4d44",
+    "vendor/opns_native_ensemble/algebra/__init__.py": "5447843a4a52cc11f6830f768a71fde8e505e857325cd9f0f8908f0e6d06635b",
+    "vendor/opns_native_ensemble/algebra/base.py": "a7dfe76587a4ed187145e89c87fed692513b508d3b443e662f897bf85c09a85d",
+    "vendor/opns_native_ensemble/decision_policy.py": "bd83940b42c1d518f5317f8ec2e23b77e9d67d00b5da59bdebb790edd3a56af9",
+    "vendor/opns_native_ensemble/encoding.py": "108163fe015c48d875a83ecbcfdca9338a219ac39b3aaa66436f026daf096d0e",
+    "vendor/opns_native_ensemble/losses.py": "4489937116a9993d939b5748da028b80df685bc2580eb02fbc8979d451e30867",
+    "vendor/opns_native_ensemble/native_tree.py": "c1e1d065baae360c9a6691426538a2bbadba2280a1269069c4ca4fb7dd9bf422",
+    "vendor/opns_native_ensemble/preprocessing.py": "0a0b6ce852f7d4403acd3667ad5b3c8147dca94bf56cf06b35f528491f087fe4",
+    "vendor/opns_native_ensemble/routing.py": "89e656a1e87191428a8756c84916313ca34ffdd8cd5b933d533e5e65a885749d",
+    "vendor/opns_native_ensemble/split_exact.py": "f3e016ba904aaca904c06b5833ce12216082fab4120fa1ac0760f3f21a7456bf",
+    "vendor/opns_native_ensemble/split_hist.py": "288cef61de484c540d90655479c7f08c8355f0d8f6662095fb1df7ce82b4ffc4",
+    "vendor/opns_native_ensemble/statistics.py": "590166d438fafda0f492bc38859921f78d279d7612179b72b4de5d1ccd984e89",
+    "vendor/shape_cart/demo.py": "b8c98af60d47e74c9582a80cbc11444710ebf2a0d2d9af9f63e5a260cd59ea83",
+    "vendor/shape_cart/demo_rgr.py": "4cd0eaa78bfcaee6a683fdbebd3e2b19313e37f89714f879cce4710e6e76831a",
+    "vendor/shape_cart/src/BiCART.py": "05375c2e4b05bfa89245058217a084766606326c647987460e4730a7e4860ddd",
+    "vendor/shape_cart/src/BranchingTree.py": "bc1b82a860ab3c9df9f38995371090844df67f57a74f2341016fe165e114fc7c",
+    "vendor/shape_cart/src/BranchingTreeRegressor.py": "8926b49868dec931b3424772467c64baeb86f3ccdcc955fff18607481de8d27f",
+    "vendor/shape_cart/src/data_utils.py": "af3e093d149a4794eb52006b0a503f681adb25199713da3dcf2cfb2e02aaaddd",
+    "vendor/shape_cart/src/dpdt_clf.py": "c8108c325dc1d9a9da29b0e8b599c8096f09cecd0cfa1c69a6c2d7c90efaa3b0",
+    "vendor/shape_cart/src/metric_utils.py": "39d7f688275e47cbd59c23cf47e2ab021ee53977b5af84ff2aec140e44cde01a",
+    "vendor/shape_cart/src/ShapeCARTClassifier.py": "d4feddcd655eb9a47992476c9b46d868c334790388b72f76f7ec7f3829816f8f",
+    "vendor/shape_cart/src/ShapeCARTRegressor.py": "34ab72465d9c41dbdde7e7148610f9e025139b01c1f025a559a828222c5d990f"
+  },
+  "backend_identity": {
+    "configuration_sha256": "ba0765e5ab0bc5a618d49ce94d23b3867acc3ec1a9918159a918e537dddcc9bd",
+    "elc_sha256": "f919c6a5f0545d572a905b62fd1fa8ceecab89f88398eef210bc645ff4a32173",
+    "elc_mode": "timed_cli",
+    "rscript_sha256": "ef1289855c01075aa5f638507df7038ff7e8a90cd367f6183601f1e0662b1541",
+    "r": {
+      "R": "R version 4.5.3 (2026-03-11)",
+      "ODRF": "0.0.5",
+      "jsonlite": "2.0.0"
+    },
+    "source_threads_setting": 1,
+    "elc_thread_note": "Archived ELC may launch up to threadCount+1 asynchronous evaluations"
+  },
+  "inner_seconds": 600,
+  "final_seconds": 3600,
+  "rss_gb": 2,
+  "workers_initial": 16,
+  "numeric_threads_per_worker": 1,
+  "independent_confirmation_established": false,
+  "maximum_fit_operations": 117000,
+  "planned_jobs": 9000,
+  "splits_sha256": {
+    "breast_cancer": "918ba79fc2af95894c84199e9aab3faf1007a515d0ed0a2db95d8f74a2953891",
+    "wine": "eaed0689faf70903f03036f86a7b0ec1d30fc95beeceabfdc9f0f1c71585d4b1",
+    "iris": "b11ab6ee44ee3097abdb07f5324248c97c83eacf427899da462fe2b6aa1699c0",
+    "digits": "5cf1807be94424d5ed1b1af91887f22e5498a85a6e1b832aea5dda273ed2f796",
+    "ionosphere": "04071ad15b29e5aea72c6c790d51de62c47a4c0f807c3a7812158e2d25579107",
+    "sonar": "67d500578e925eb00b4e8c95c18844a7e14e4a45dcc8e0a8c9c06e1baa306278",
+    "pmlb_appendicitis": "54dc7a93d198d687ca3ef97279174818d728bf49a36d82745861f876fc1abf62",
+    "pmlb_backache": "5245cc684ba01d9afbb740136533ba66bbf0d0ccb6f8c10dbdf5043eb149bfb7",
+    "pmlb_balance_scale": "15e89ece1a85c252045d0fb0567157bb32202ba5dd843b3dab003f5d05c73dc7",
+    "pmlb_biomed": "7517bb3074d88cdee4e5bacabc79b380ec5356a2d7f79719d093bbf8e073d8df",
+    "pmlb_breast_cancer": "3917044d6a4503f97b82eef4e1e741ac0d889063b611be2f026ff4ae95b9018f",
+    "pmlb_breast_cancer_wisconsin_original": "07469aee71ce62562436deb9678edf67b98ff4b26fbf5e9a12fd967573600a2e",
+    "pmlb_bupa": "6659d0140c4a1fc719faf93cc970b8d8069fbfb600cf1d762dea6a8475aa70fd",
+    "pmlb_car_evaluation": "129c5f42afbf67087a9fd53a15dfb3ecd05e15bcc1be4d16e26c94494bcf52ef",
+    "pmlb_cloud": "d2bda3f6b6ac760c753b4d9d9c54ddf10cdab4aedbd50cfccad8a526ef6d138d",
+    "pmlb_collins": "ee25fcbacb755e1899c5e4fbba609b786cc84f5b961eef1ad86e8e999856669c",
+    "pmlb_congressional_voting_records": "65ba77ab86a76f9c5ec156dd2af44dbcc522a356e9062dc9111f8bf089612389",
+    "pmlb_contraceptive_method": "617bdd4a874bb171d45eebedb1b303e50a99654b54a99b672972a7304363510e",
+    "pmlb_credit_approval_australia": "1ee9a230af1eb95ae32a00397db41c35c3227f81ba4c5552fb26914bb29aedb0",
+    "pmlb_credit_approval_germany": "d4446a7973983ebaac4aa91261c4eae846d666869f673009bf77c17dae2825f8",
+    "pmlb_dermatology": "b2b08376d72966db13fe2b58055f68455dd0f3c162fd5f1cb9a40b3b1b79563e",
+    "pmlb_ecoli": "fc931e0a44e8ed930dccf6eb23513388179e268b03cd378e1982e97bf57e3d1a",
+    "pmlb_flags": "86cff1f2d55598274c5903a0429e87c8e823fb4ca01de1aa67ea70c6ce490724",
+    "pmlb_glass2": "e6b79be607c4cb1446a643ac9e6b54176a76475f671fe2420cd01577248f5f65",
+    "pmlb_haberman": "93fa57f155179f7e3c3bce772dfd7a665960136832e18b9fb3384cfdf50d8e94",
+    "pmlb_hayes_roth": "23eab91d60b7ed04c33399da3fc66cac13c08715d0f830d2eabdb1e605b273ef",
+    "pmlb_heart_disease_cleveland": "3253f7580bc59c5831ae2383905ae198d6b16c7bafc35902ca9d05b443430d9e",
+    "pmlb_hepatitis": "07c3e5795ef5c6e14bc3d4072e06a52d0b851a907e40faca469691217449508c",
+    "pmlb_horse_colic_outcome": "cdbcb0ba26679613e4d8d0cbe6f866ac75041c2e85df8b6cb0b5989802bf74dc",
+    "pmlb_irish": "4f9c9d9e921ab2956846837075880cbef069e5e19495be12d5fad0a9c3d303da",
+    "pmlb_lupus": "a145512cbdf36d7a98b9794e9040aa7efb3f48c432b4a9a585b44d8ab5c8c517",
+    "pmlb_mfeat_morphological": "154e045fb45ebe0f02bf50c471c396bb38b10a2a6152f8802460a91ded752b67",
+    "pmlb_molecular_biology_promoters": "b5adbde0bc5980663b1ab6c6d5f59791533373165e54360e8fb3b18a437cca62",
+    "pmlb_new_thyroid": "2593ef5d4da82e8562ffd37a051b8091bdedc4eb800eab82c3623d4633f94a48",
+    "pmlb_penguins": "a6f9dd1f2e23f14293f864be1ea66e8a5cf21a3cd2a6893e9761c5105980cbcc",
+    "pmlb_postoperative_patient_data": "2f74e4f80b83cac6eeec01102baf119c42588275b1926f9c646801c65860f6f7",
+    "pmlb_prnn_crabs": "0d6817880b5c4b2fc33c373f4c10d72a59e8a7c770905d8a86d860742107cdd3",
+    "pmlb_profb": "77c238259d6a07a6226ab500b61e55d31fedba3c6b97ed79c5ff2008f4d9c2fa",
+    "pmlb_saheart": "69eb9659f7c8f46a956510a2ab1e8c23924965115d57d3ac2b85df75aba665f1",
+    "pmlb_schizo": "7367a2eaaefeabefbd4d027dc842cf844319109aff292c0c5e0365b940c963f9",
+    "pmlb_soybean": "eb5fb54a48879e4ddab1b8444062f567f9da0e1cfba1abaf66d54dc6283ca7b9",
+    "pmlb_spectf": "631fd6fa2c7dfd106b8bdebfc6268641ca5f670f121c4d2db0c97883e5fe4d48",
+    "pmlb_tae": "8d76f5a2c4251c08e840b166f6eed8a6774111f2440a0dd4a149d307a9d1056f",
+    "pmlb_tic_tac_toe": "16eeebb012c9be1ffbcc5bf1073fdefb1c9baea9f80aac2802aa5ae496768e17",
+    "pmlb_tokyo1": "2d785a6a36d8e9a1f0568bb2e56cb752c2158d6b29821d801258b44b67081215",
+    "pmlb_vehicle": "9c63c82225ee391434e7a4a43b3024689fe25db154fe4a6680d97e9e7a4c54b8",
+    "pmlb_vowel": "5763fe4ec56aba2dbb8faedb78c6d098a9db28eb242452ac83a56c0b61a40c3b",
+    "pmlb_wine_quality_red": "750918aed7a21e0cab79d7445e8066041f85e4bb27cd09eb214f84aba58af126",
+    "pmlb_yeast": "20569f6c04671048d33c3498e080f1bbba24b08ba58f06022a4c62d98f94cf21",
+    "pmlb_analcatdata_asbestos": "e5872924912003ff1a3750b0a7a912fa51874b370e07c2397e641a1397ec7772",
+    "pmlb_spambase": "12f2e6cf1c8f3300e90b36130764fb75d3b49780df9781b59f94593d68750be3",
+    "pmlb_magic": "8287ee7697c2ce85be35fd3f42e9572880c80f686f6f24dfaa4e9162ffb31a16",
+    "pmlb_letter": "21c3d952f113c1f83a805e8d1b3cb0c7c91409938578f6f12a51a0f1419f52fc",
+    "pmlb_pendigits": "7ca65840130a10722dafed14383d3554499aa4b04bb2a3493432cfd1f8f68f1b",
+    "pmlb_satimage": "9baf4bd3cd075a244ea719fd506eaf0b746dafae69e6a8f236017ab83ba1290a",
+    "pmlb_segmentation": "c9ef88dc0896a72860a6b6e586eab0a098895e3ad89e319074e279749065bc57",
+    "pmlb_mushroom": "3039c9e1bf5a175d55b7d64a3b0911ee5220930dc44d0e5355db336b25b65b8f",
+    "pmlb_chess": "78f92227457ccc76913a6782443edabaaad58c608ffae46d6e0f7398aa3e25de",
+    "pmlb_churn": "46f6735431907dcf71d42bd6a31f6e7daf77a94407b52af8bf7caf3f5d47af3b",
+    "pmlb_ann_thyroid": "1b1694d0da627266bf7292488f14ead2381144d0c0c05c80726fcda7fc2d542b",
+    "pmlb_banana": "625f4b2ba2af98dc78cada5d02ac1b4aaaa9a292efbba6eee25caf322a10c9fb",
+    "pmlb_phoneme": "07cca998da6d31898f30b2166b7174560442b4242a4feac09b51570b6e03b0b5",
+    "pmlb_page_blocks": "b54fbd23faf06656615dcc71a018ee37acd3394368dc682c8a172b90b625d6cc",
+    "pmlb_splice": "9bb823e39aa90b17e54a2bb81c8b9980ac810450aad6867fdda63c29e5821a8b",
+    "pmlb_texture": "f713fa21e1bf23eb1913f75967135d56eed1bb037bbe71caa5f1070b978d4db7",
+    "pmlb_coil2000": "4e9b7034b7a170e67085d576d46286cfd96c84a2e4864c0fdf438f4d0554b0f1",
+    "pmlb_titanic": "753f8a96026bd6c3019bb5ea2477f262e15cadf8783203f550aa3a42f559f94c",
+    "pmlb_waveform_21": "25ffc1d9325914ed91a7afe23dbfab96bf9da9a23f17c840701d972585b07e28",
+    "pmlb_ring": "ab4748f1ff174eb62570dd263e7b26253a1079d5c322fbf78be83b0a51c6af60",
+    "pmlb_twonorm": "0bd954f4129f63b7b3439b43a0f302107483d83aa35bb0b10d5ff90c95bb66ac",
+    "pmlb_movement_libras": "4a7e9e801448a793c620447bdf804d23dfb65825ab1afc8c62bbe97b5ee823d3",
+    "pmlb_heart_disease_hungarian": "bfabb2c43cd98d5a8354a76f8f21b7b71ee3b74942cf25e4850b63288d2535ca",
+    "pmlb_heart_disease_va_long_beach": "a3e49a569af7f4630c6375024f8e5b7e0f251949afda1d6e70c7becd20f2e621",
+    "pmlb_heart_disease_zurich": "2cb37127685bc6fa18b759a84d78a0e0d20eab50cf6e247fa5dc3852a3012a21",
+    "pmlb_cars": "595c6c8532fcb942406a2f0ef614db05eaedb9e0d290af487f63e93b199e2b1a",
+    "pmlb_clean1": "b53a0662315ed661f83308fbfb39f0c8285cfa4de9eebcecbc2daa5bb6021958",
+    "pmlb_calendarDOW": "da6b87d0531d3f414e5e7665397771e13ef7608c3865d147cdbb1b0e99403d6d",
+    "pmlb_labor": "70b0b21722b6c8c2de682268761f9fd6ea8d49f6a478fd9035c0414db4c49aea",
+    "pmlb_monk1": "e81a64d922fc1e96c6eb9e314a958aade4d10998b726f44bd69dcce3f48fd88c",
+    "pmlb_monk2": "fdb5f04c9eaf7ef09fc3013bdabd86122946859f3ca6acf7dcec3b6d0f8a8628",
+    "pmlb_monk3": "da15b7bfa797898ff354fd9f6cf1b4146251c076593a78c453469e165abeec8e",
+    "pmlb_led7": "e9a582267622a1a433effb3f0b711203f66b929efbfd7ce05870c219eeb5c87c",
+    "pmlb_Hill_Valley_with_noise": "f5c11b43aed7a50895dfc3a9b5589f1600b3f2020ff2dd30addb1722295b2290",
+    "pmlb_analcatdata_aids": "5b299bf44320ae7aca8300427fdde1f1aa808baca592009e6314042628cb7351",
+    "pmlb_analcatdata_authorship": "ec3ae1a2eab77f519fe79e8d5b7292e0b19b28828c5055a47bcd1c412a092d67",
+    "pmlb_analcatdata_bankruptcy": "c54ae2f2bdf63f5ae8b44dda3ecd8b8714f9499041251c4e1237e076b0a94018",
+    "pmlb_analcatdata_boxing1": "143814fa1f780679fd8fb9a1fbc0a4b49e32e6a315687e6ff0012efc06b51e96",
+    "pmlb_analcatdata_creditscore": "30e054f1bd18733041124226fab88bd7b1c377b069cde83de890418a64da3ca2",
+    "pmlb_analcatdata_cyyoung8092": "806b6cb3a61484e1697cdd9f3878f525c231d338c4c685cb2a867374f4891861",
+    "pmlb_analcatdata_dmft": "94f329103d3e3c75ccf1e3f9e7c8f82789c78dc0cc00ee1ea70d5138011416f8",
+    "pmlb_analcatdata_fraud": "1bfb4a17dadc934db4e77d629fadd88690189dd8bb8c8ffe66506ec440556f55",
+    "pmlb_analcatdata_germangss": "da690d758998e858ba45b26f713f4efe72ff84d67dbc9eacc3830ca4f8377f91",
+    "pmlb_analcatdata_happiness": "a9fa498d0f6f42d93d27def03876d9ebecc13ade41de3904306b3d1fd8ef134f",
+    "pmlb_analcatdata_japansolvent": "14de643108e362103a659748c854612cf4b9168552e9260bcc45c27369733bbf",
+    "pmlb_analcatdata_lawsuit": "1fc1805617f609540e1245d57a8196b096593a4ce430631980df35ff76e1459f",
+    "pmlb_confidence": "bd101b35b5b0697d1278762dd6a224802dd9e3ba1f0902560cc073b4abf665c0",
+    "pmlb_corral": "82e356e21426074e337dd1729c7cb73b6a49da07f5e1f14f83efa34eeef0b77d",
+    "pmlb_mofn_3_7_10": "484fbd6a23ffdf271bcbe1482f3aba1fcd9708a15498cafe5ab8188b587875b0",
+    "pmlb_mux6": "39d93fb5449b010d33a5e6209d2efe2319bf9fd041ef2db917c164bc36d9dff8",
+    "pmlb_nursery": "35ef72d84c4b1c70631c2d3512710275f393c05e95310151e775dd79d33e93e0"
+  }
+}
