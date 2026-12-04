@@ -40,7 +40,28 @@
 
 ## 查看归档与复跑
 
-GitHub 提供实验源码、主要配置、冻结数据与划分，以及与报告相关的结果表。下文的离线安装、包清单校验与原生后端复跑命令适用于本地完整项目。原始拟合产物、试跑和离线二进制依赖保存在本地归档。
+### 从全新克隆复现实验
+
+使用 Linux x86_64、Bash 和 Python 3.13（归档使用 3.13.5）。Git 仓库提供源码、24 个数据集、冻结划分、实验协议和主要报表。首次运行自动下载并校验三份固定依赖包，随后从仓库中的源码快照恢复穷举和有限候选两轮实际使用的代码。每个快照按对应服务器 `PROTOCOL.json` 的清单哈希验证。 [复现依赖 Release](https://github.com/Pash-Likin/OPNs-CART/releases/tag/reproducibility-2026-12-04)
+
+```bash
+git clone https://github.com/Pash-Likin/OPNs-CART.git
+cd OPNs-CART
+
+# 在 Appendicitis 上检查两版原生后端及端到端拟合
+bash reproduction/run.sh smoke
+
+# 运行主分类、有限候选补跑、结构、固定和重调预算、容量
+bash reproduction/run.sh all
+```
+
+完整运行生成的原始逐折结果位于 `.reproduction/exhaustive/outputs/` 和 `.reproduction/budgeted/outputs/`，合并的六方法主表和十项联合 Holm 检验位于 `.reproduction/main_results/`。可传入一个归档运行 ID 单独执行对应实验，例如 `bash reproduction/run.sh structure_w32`。已建立的同一运行可用原命令续跑。默认 32 个 worker，可用 `OPNS_WORKERS=4` 调整，续跑时保持初次运行的 worker 数。若 Python 解释器路径不同，可用 `OPNS_PYTHON=/path/to/python3.13` 指定。
+
+穷举 ELC 受每次内层拟合 600 秒、最终拟合 3,600 秒的墙钟限制，完成覆盖和耗时可能随主机负载变化。`all` 会保留穷举轮的失败记录并继续运行其他实验。分类主表使用同一批冻结划分上的有限候选 ELC；源码和划分有哈希校验，硬件上限引起的覆盖或耗时差异需按新运行报告。
+
+已提前下载 Release 的三个依赖包时，可执行 `python3.13 -B reproduction/prepare.py --assets /path/to/assets` 离线准备。随后运行同样的 `bash reproduction/run.sh smoke` 或 `all`。GitHub 发布内容包含训练所需的输入，归档中数十万份历史模型、预测和逐次拟合文件由复跑生成。
+
+### 已有本地完整项目
 
 已有归档位于 `classification_benchmark/outputs/<run-id>/`，其 `results/` 目录保存模型汇总、逐折、逐数据集、配对及逐类 OOF 指标。模型、预测、划分与失败记录保存在各自的运行目录。 [归档来源与校验](results_summary/PROVENANCE.json) · [项目收据](PROJECT_RECEIPT.json)
 

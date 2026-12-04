@@ -1,0 +1,17 @@
+{
+  "release": "reproducibility-2026-12-04",
+  "assets": {
+    "opns-cart-python-wheels.tar.gz": {
+      "size": 98991475,
+      "sha256": "1ced141c79f4b918266547153bac88fdac2ec8a2833536b53ad8912080a9a97e"
+    },
+    "opns-cart-linux-conda.tar.gz": {
+      "size": 272081811,
+      "sha256": "d24841ce7530ce54d73b9853b9cf838cfc418cd318ac94994ccfd574d054db89"
+    },
+    "opns-cart-r-sources-and-vendor.tar.gz": {
+      "size": 41051063,
+      "sha256": "32c40680d9938e98ac99795efe489e86fb4855918daa5ce0bc543b3beba8a448"
+    }
+  }
+}
